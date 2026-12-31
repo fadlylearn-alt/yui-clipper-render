@@ -1,0 +1,287 @@
+{
+  "segments": [
+    {
+      "type": "video",
+      "url": "https://drive.google.com/uc?export=download&id=1tOW5nfuScd3vyC_w3lYQwjS_8sNwnMpB",
+      "start": 0,
+      "duration": 5.4,
+      "text": {
+        "lines": [
+          "Pengen juga dapat motor",
+          "kayak abangnya?"
+        ],
+        "position": "top",
+        "fontSize": 58
+      }
+    },
+    {
+      "type": "video",
+      "url": "https://drive.google.com/uc?export=download&id=1m9TEanlSm1oKHYa2fThFxIlUM9m4Yg4n",
+      "start": 1.2,
+      "duration": 10.6
+    },
+    {
+      "type": "video",
+      "url": "https://drive.google.com/uc?export=download&id=1MnoFLDQsRUyf47m145TN9AoLKW_GhTdt",
+      "start": 13.0,
+      "duration": 2.8
+    },
+    {
+      "type": "video",
+      "url": "https://drive.google.com/uc?export=download&id=1ejL7tqE2AWEEJCWs08wnnAaG92H1WN5e",
+      "start": 7.5,
+      "duration": 5,
+      "mute": true,
+      "text": {
+        "lines": [
+          "Temukan kupon gosok",
+          "di dalam kemasan MILKOW"
+        ],
+        "position": "bottom",
+        "fontSize": 54
+      }
+    },
+    {
+      "type": "video",
+      "url": "https://drive.google.com/uc?export=download&id=1m9TEanlSm1oKHYa2fThFxIlUM9m4Yg4n",
+      "start": 18.2,
+      "duration": 3.9
+    }
+  ],
+  "musicUrl": "https://assets.mixkit.co/music/33/33.mp3",
+  "config": {
+    "style": "simple-vertical",
+    "hookTitle": "",
+    "hookAccent": "",
+    "hookSubtitle": "",
+    "showLabel": "",
+    "episodeLabel": "",
+    "speakerName": "",
+    "speakerRole": "",
+    "footerCredit": "",
+    "credit": "",
+    "endingQuote": "",
+    "endingAccent": "",
+    "durationSec": 27.7,
+    "emphasisWords": [
+      "motor",
+      "MILKOW",
+      "hadiah",
+      "kupon"
+    ],
+    "crop": {
+      "wideRanges": [],
+      "wideScale": 1.85,
+      "origin": "50% 38%",
+      "x": 0.5,
+      "scale": 1
+    },
+    "assets": []
+  },
+  "words": [
+    {
+      "w": "Ya",
+      "t": 0.0
+    },
+    {
+      "w": "Allah,",
+      "t": 0.26
+    },
+    {
+      "w": "kapan",
+      "t": 0.6
+    },
+    {
+      "w": "aku",
+      "t": 0.82
+    },
+    {
+      "w": "bisa",
+      "t": 0.96
+    },
+    {
+      "w": "dapat",
+      "t": 1.2
+    },
+    {
+      "w": "motor",
+      "t": 1.46
+    },
+    {
+      "w": "ya",
+      "t": 1.76
+    },
+    {
+      "w": "Allah.",
+      "t": 1.96
+    },
+    {
+      "w": "Pengen",
+      "t": 2.72
+    },
+    {
+      "w": "juga",
+      "t": 3.12
+    },
+    {
+      "w": "bisa",
+      "t": 3.36
+    },
+    {
+      "w": "dapat",
+      "t": 3.6
+    },
+    {
+      "w": "motor",
+      "t": 3.94
+    },
+    {
+      "w": "kayak",
+      "t": 4.26
+    },
+    {
+      "w": "abangnya.",
+      "t": 4.48
+    },
+    {
+      "w": "karena",
+      "t": 5.4
+    },
+    {
+      "w": "di",
+      "t": 5.7
+    },
+    {
+      "w": "sini",
+      "t": 5.96
+    },
+    {
+      "w": "banyak",
+      "t": 6.2
+    },
+    {
+      "w": "kesempatan",
+      "t": 6.74
+    },
+    {
+      "w": "yang",
+      "t": 7.46
+    },
+    {
+      "w": "menarik",
+      "t": 7.6
+    },
+    {
+      "w": "iya,",
+      "t": 10.12
+    },
+    {
+      "w": "iya",
+      "t": 11.42
+    },
+    {
+      "w": "kesempatan",
+      "t": 11.76
+    },
+    {
+      "w": "menarik",
+      "t": 12.28
+    },
+    {
+      "w": "selain",
+      "t": 12.82
+    },
+    {
+      "w": "dapat",
+      "t": 13.34
+    },
+    {
+      "w": "baik",
+      "t": 13.68
+    },
+    {
+      "w": "untuk",
+      "t": 14.1
+    },
+    {
+      "w": "si",
+      "t": 14.38
+    },
+    {
+      "w": "bayi",
+      "t": 14.62
+    },
+    {
+      "w": "dan",
+      "t": 15.24
+    },
+    {
+      "w": "si",
+      "t": 15.42
+    },
+    {
+      "w": "kecil",
+      "t": 15.56
+    },
+    {
+      "w": "banyak",
+      "t": 16.16
+    },
+    {
+      "w": "banget",
+      "t": 16.7
+    },
+    {
+      "w": "hadiah",
+      "t": 17.06
+    },
+    {
+      "w": "yang",
+      "t": 17.68
+    },
+    {
+      "w": "ada",
+      "t": 17.82
+    },
+    {
+      "w": "di sini",
+      "t": 18.0
+    },
+    {
+      "w": "ya",
+      "t": 18.46
+    },
+    {
+      "w": "pokoknya",
+      "t": 23.98
+    },
+    {
+      "w": "untuk",
+      "t": 24.68
+    },
+    {
+      "w": "para",
+      "t": 25.36
+    },
+    {
+      "w": "bunda",
+      "t": 25.6
+    },
+    {
+      "w": "jangan",
+      "t": 26.02
+    },
+    {
+      "w": "lupa",
+      "t": 26.32
+    },
+    {
+      "w": "beli",
+      "t": 26.72
+    },
+    {
+      "w": "MILKOW",
+      "t": 27.04
+    }
+  ]
+}
