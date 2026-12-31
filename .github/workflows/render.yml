@@ -46,6 +46,13 @@ jobs:
       - name: Install dependensi
         run: npm install --no-audit --no-fund
 
+      - name: Pastikan ffmpeg ada (montase segments)
+        run: |
+          if ! command -v ffmpeg >/dev/null; then
+            sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          fi
+          ffmpeg -version | head -1
+
       - name: Siapkan materi, font, config
         run: python3 scripts/prepare_job.py "${{ steps.job.outputs.name }}"
 
