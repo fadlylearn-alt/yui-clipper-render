@@ -1,0 +1,475 @@
+{
+ "clipUrl": "https://drive.google.com/uc?export=download&id=GANTI_FILE_ID_MATERI",
+ "musicUrl": "",
+ "config": {
+  "assets": [
+   {
+    "from": 0,
+    "items": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5"
+    ],
+    "label": "Tolikara \u00b7 Papua Pegunungan",
+    "title": "lima anak, dipilih secara acak",
+    "to": 6.2,
+    "type": "dots"
+   },
+   {
+    "from": 6.2,
+    "items": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6"
+    ],
+    "label": "dalam enam bulan",
+    "title": "matematika kelas satu sampai enam",
+    "to": 16.5,
+    "type": "staircase"
+   },
+   {
+    "from": 16.5,
+    "label": "ujian nasional \u00b7 satu anak mencapai 100",
+    "max": 100,
+    "title": "nilainya di atas sembilan puluh",
+    "to": 24.6,
+    "type": "arc",
+    "unit": "",
+    "value": 100
+   },
+   {
+    "from": 24.6,
+    "items": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6"
+    ],
+    "label": "bukan bertahun-tahun",
+    "title": "lima sampai enam bulan latihan",
+    "to": 30.6,
+    "type": "timeline"
+   },
+   {
+    "from": 30.6,
+    "label": "bukan sesuatu yang susah sebenarnya",
+    "title": "dari nol, bisa.",
+    "to": 35.6,
+    "type": "quote"
+   }
+  ],
+  "crop": {
+   "origin": "24% 40%",
+   "wideRanges": [
+    [
+     0,
+     4.37
+    ],
+    [
+     29.43,
+     37.1
+    ]
+   ],
+   "wideScale": 1.85
+  },
+  "durationSec": 37.1,
+  "emphasisWords": [
+   "6",
+   "100.",
+   "90.",
+   "nol",
+   "bisa.",
+   "random.",
+   "matematika"
+  ],
+  "endingAccent": "bisa",
+  "endingQuote": "Dari nol, bisa.",
+  "episodeLabel": "N\u00ba 291",
+  "footerCredit": "",
+  "hookAccent": "bisa.",
+  "hookSubtitle": "Lima anak yang awalnya tidak bisa berhitung.",
+  "hookTitle": "Dari nol, bisa.",
+  "showLabel": "Endgame",
+  "speakerName": "Prof. Yohanes Surya",
+  "speakerRole": "Edukator \u00b7 penggagas metode GASING",
+  "style": "editorial-elegant",
+  "credit": ""
+ },
+ "words": [
+  {
+   "w": "Mereka",
+   "t": 0.13
+  },
+  {
+   "w": "nggak",
+   "t": 0.41
+  },
+  {
+   "w": "bisa",
+   "t": 0.57
+  },
+  {
+   "w": "semua.",
+   "t": 0.77
+  },
+  {
+   "w": "Akhirnya",
+   "t": 1.25
+  },
+  {
+   "w": "kita",
+   "t": 1.73
+  },
+  {
+   "w": "ambil",
+   "t": 1.85
+  },
+  {
+   "w": "random.",
+   "t": 2.17
+  },
+  {
+   "w": "Dan",
+   "t": 3.05
+  },
+  {
+   "w": "dilatih",
+   "t": 3.57
+  },
+  {
+   "w": "6",
+   "t": 4.41
+  },
+  {
+   "w": "bulan",
+   "t": 4.69
+  },
+  {
+   "w": "mereka",
+   "t": 5.09
+  },
+  {
+   "w": "itu",
+   "t": 5.37
+  },
+  {
+   "w": "bisa",
+   "t": 5.57
+  },
+  {
+   "w": "mengerjakan",
+   "t": 5.73
+  },
+  {
+   "w": "matematika",
+   "t": 6.61
+  },
+  {
+   "w": "kelas",
+   "t": 7.17
+  },
+  {
+   "w": "1",
+   "t": 7.41
+  },
+  {
+   "w": "sampai",
+   "t": 7.65
+  },
+  {
+   "w": "kelas",
+   "t": 7.81
+  },
+  {
+   "w": "6.",
+   "t": 8.09
+  },
+  {
+   "w": "Masyaallah.",
+   "t": 9.05
+  },
+  {
+   "w": "Cuma",
+   "t": 9.61
+  },
+  {
+   "w": "6",
+   "t": 9.97
+  },
+  {
+   "w": "bulan.",
+   "t": 10.25
+  },
+  {
+   "w": "Dan",
+   "t": 11.17
+  },
+  {
+   "w": "mereka",
+   "t": 11.53
+  },
+  {
+   "w": "kan",
+   "t": 11.77
+  },
+  {
+   "w": "ikut",
+   "t": 11.89
+  },
+  {
+   "w": "ujian",
+   "t": 12.09
+  },
+  {
+   "w": "nasional",
+   "t": 12.41
+  },
+  {
+   "w": "waktu",
+   "t": 12.77
+  },
+  {
+   "w": "itu.",
+   "t": 13.01
+  },
+  {
+   "w": "Itu",
+   "t": 13.53
+  },
+  {
+   "w": "yang",
+   "t": 13.73
+  },
+  {
+   "w": "ikut",
+   "t": 13.89
+  },
+  {
+   "w": "ujian",
+   "t": 14.09
+  },
+  {
+   "w": "nasional",
+   "t": 14.37
+  },
+  {
+   "w": "beberapa",
+   "t": 14.85
+  },
+  {
+   "w": "anak",
+   "t": 15.21
+  },
+  {
+   "w": "itu",
+   "t": 15.49
+  },
+  {
+   "w": "yang",
+   "t": 15.65
+  },
+  {
+   "w": "ikut",
+   "t": 15.77
+  },
+  {
+   "w": "yang",
+   "t": 16.09
+  },
+  {
+   "w": "waktu",
+   "t": 16.25
+  },
+  {
+   "w": "kelas",
+   "t": 16.53
+  },
+  {
+   "w": "3",
+   "t": 16.73
+  },
+  {
+   "w": "kalau",
+   "t": 16.93
+  },
+  {
+   "w": "nggak",
+   "t": 17.05
+  },
+  {
+   "w": "salah",
+   "t": 17.17
+  },
+  {
+   "w": "ada",
+   "t": 17.33
+  },
+  {
+   "w": "tiga",
+   "t": 17.49
+  },
+  {
+   "w": "orang",
+   "t": 17.77
+  },
+  {
+   "w": "dari",
+   "t": 18.05
+  },
+  {
+   "w": "lima.",
+   "t": 18.65
+  },
+  {
+   "w": "itu",
+   "t": 19.85
+  },
+  {
+   "w": "nilainya",
+   "t": 20.13
+  },
+  {
+   "w": "di",
+   "t": 20.53
+  },
+  {
+   "w": "atas",
+   "t": 20.69
+  },
+  {
+   "w": "90.",
+   "t": 21.01
+  },
+  {
+   "w": "Ada",
+   "t": 22.69
+  },
+  {
+   "w": "satu",
+   "t": 22.93
+  },
+  {
+   "w": "anak",
+   "t": 23.13
+  },
+  {
+   "w": "dapat",
+   "t": 23.37
+  },
+  {
+   "w": "100.",
+   "t": 23.57
+  },
+  {
+   "w": "Wah.",
+   "t": 24.41
+  },
+  {
+   "w": "Ujian",
+   "t": 24.57
+  },
+  {
+   "w": "nasional.",
+   "t": 24.93
+  },
+  {
+   "w": "Cuma",
+   "t": 25.41
+  },
+  {
+   "w": "5",
+   "t": 25.85
+  },
+  {
+   "w": "bulan",
+   "t": 26.09
+  },
+  {
+   "w": "training",
+   "t": 26.73
+  },
+  {
+   "w": "gitu,",
+   "t": 27.17
+  },
+  {
+   "w": "5",
+   "t": 27.69
+  },
+  {
+   "w": "6",
+   "t": 27.93
+  },
+  {
+   "w": "bulan",
+   "t": 28.13
+  },
+  {
+   "w": "training.",
+   "t": 28.33
+  },
+  {
+   "w": "Artinya",
+   "t": 29.01
+  },
+  {
+   "w": "apa?",
+   "t": 29.41
+  },
+  {
+   "w": "Bisa",
+   "t": 30.21
+  },
+  {
+   "w": "gitu",
+   "t": 30.81
+  },
+  {
+   "w": "loh,",
+   "t": 31.05
+  },
+  {
+   "w": "dari",
+   "t": 31.45
+  },
+  {
+   "w": "nol",
+   "t": 31.81
+  },
+  {
+   "w": "bisa.",
+   "t": 32.21
+  },
+  {
+   "w": "Jadi,",
+   "t": 32.93
+  },
+  {
+   "w": "bukan",
+   "t": 33.13
+  },
+  {
+   "w": "sesuatu",
+   "t": 33.49
+  },
+  {
+   "w": "yang",
+   "t": 33.93
+  },
+  {
+   "w": "susah",
+   "t": 34.65
+  },
+  {
+   "w": "sebenarnya.",
+   "t": 35.05
+  }
+ ]
+}
