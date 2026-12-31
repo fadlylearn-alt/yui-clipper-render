@@ -1,0 +1,73 @@
+name: Render klip yui-clipper
+
+# Terpicu saat Yui push file job baru: jobs/<nama>/job.json
+# Hasil render di-commit balik ke outputs/<nama>.mp4 dan juga jadi artifact.
+on:
+  push:
+    paths:
+      - "jobs/**/job.json"
+  workflow_dispatch:
+    inputs:
+      job:
+        description: "Nama job (folder di jobs/)"
+        required: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: render-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+
+      - name: Tentukan job
+        id: job
+        run: |
+          if [ -n "${{ inputs.job }}" ]; then
+            echo "name=${{ inputs.job }}" >> "$GITHUB_OUTPUT"
+          else
+            name=$(git diff --name-only HEAD^ HEAD -- 'jobs/*/job.json' | head -1 | cut -d/ -f2)
+            echo "name=$name" >> "$GITHUB_OUTPUT"
+          fi
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependensi
+        run: npm install --no-audit --no-fund
+
+      - name: Siapkan materi, font, config
+        run: python3 scripts/prepare_job.py "${{ steps.job.outputs.name }}"
+
+      - name: Render Remotion
+        run: |
+          mkdir -p outputs
+          start=$(date +%s)
+          npx remotion render src/index.ts ClipEdit "outputs/${{ steps.job.outputs.name }}.mp4" --codec=h264 --crf=18 --concurrency=4
+          echo "Render selesai dalam $(( $(date +%s) - start )) detik" >> "$GITHUB_STEP_SUMMARY"
+          ls -lh "outputs/${{ steps.job.outputs.name }}.mp4" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Unggah artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: klip-${{ steps.job.outputs.name }}
+          path: outputs/${{ steps.job.outputs.name }}.mp4
+          retention-days: 14
+
+      - name: Commit hasil balik ke repo
+        run: |
+          git config user.name "yui-clipper-render"
+          git config user.email "actions@github.com"
+          git add "outputs/${{ steps.job.outputs.name }}.mp4"
+          git commit -m "Hasil render ${{ steps.job.outputs.name }}" || echo "Tidak ada perubahan"
+          git push
