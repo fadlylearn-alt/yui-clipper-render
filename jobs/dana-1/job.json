@@ -1,0 +1,456 @@
+{
+ "canvas": [
+  1280,
+  720
+ ],
+ "segments": [
+  {
+   "type": "video",
+   "file": "jobs/dana-1/segments/m03.mp4",
+   "start": 40.14,
+   "duration": 11.5,
+   "cropX": 0.5,
+   "text": {
+    "lines": [
+     "1,5 tahun ngonten,",
+     "cuma dapat Rp1,5 juta"
+    ],
+    "position": "top",
+    "fontSize": 54
+   }
+  },
+  {
+   "type": "video",
+   "file": "jobs/dana-1/segments/m07.mp4",
+   "start": 16.74,
+   "duration": 16.66,
+   "cropX": 0.5,
+   "text": {
+    "lines": [
+     "Ibu Adah: komisi Rp100 juta",
+     "dari Affiliate DANA Bisnis",
+     "dalam 5 bulan"
+    ],
+    "position": "top",
+    "fontSize": 54
+   }
+  },
+  {
+   "type": "video",
+   "file": "jobs/dana-1/segments/m09.mp4",
+   "start": 6.92,
+   "duration": 10.6,
+   "cropX": 0.5,
+   "text": {
+    "lines": [
+     "Fitur affiliate baru,",
+     "kesempatan besar untuk",
+     "semua orang"
+    ],
+    "position": "top",
+    "fontSize": 54
+   }
+  },
+  {
+   "type": "photo",
+   "file": "jobs/dana-1/segments/cta.jpg",
+   "duration": 3.6,
+   "zoom": true,
+   "text": {
+    "lines": [
+     "Yuk cobain fitur Affiliate",
+     "DANA Bisnis di aplikasi",
+     "DANA kamu"
+    ],
+    "position": "bottom",
+    "fontSize": 56
+   }
+  }
+ ],
+ "musicUrl": "",
+ "config": {
+  "style": "data-motion",
+  "hookTitle": "1,5 tahun cuma Rp1,5 juta, lalu Rp100 juta",
+  "hookAccent": "",
+  "hookSubtitle": "",
+  "showLabel": "",
+  "episodeLabel": "",
+  "speakerName": "Ibu Adah",
+  "speakerRole": "Affiliate DANA Bisnis",
+  "footerCredit": "",
+  "credit": "",
+  "endingQuote": "",
+  "endingAccent": "",
+  "durationSec": 42.36,
+  "emphasisWords": [
+   "100",
+   "juta",
+   "DANA",
+   "affiliate",
+   "FYP",
+   "referral"
+  ],
+  "crop": {
+   "wideRanges": [],
+   "wideScale": 1.85,
+   "origin": "50% 38%",
+   "x": 0.5,
+   "scale": 1
+  },
+  "assets": []
+ },
+ "words": [
+  {
+   "w": "Dan",
+   "t": 0.0
+  },
+  {
+   "w": "itu",
+   "t": 0.36
+  },
+  {
+   "w": "pun",
+   "t": 0.68
+  },
+  {
+   "w": "belum",
+   "t": 0.86
+  },
+  {
+   "w": "ada",
+   "t": 1.14
+  },
+  {
+   "w": "hasilnya",
+   "t": 1.38
+  },
+  {
+   "w": "Kak.",
+   "t": 1.84
+  },
+  {
+   "w": "Jadi",
+   "t": 2.28
+  },
+  {
+   "w": "sekitar",
+   "t": 2.64
+  },
+  {
+   "w": "1",
+   "t": 3.12
+  },
+  {
+   "w": "setengah",
+   "t": 3.32
+  },
+  {
+   "w": "tahun",
+   "t": 4.28
+  },
+  {
+   "w": "itu",
+   "t": 4.74
+  },
+  {
+   "w": "hanya",
+   "t": 5.18
+  },
+  {
+   "w": "sekitar",
+   "t": 5.94
+  },
+  {
+   "w": "1,5",
+   "t": 6.66
+  },
+  {
+   "w": "aja.",
+   "t": 8.1
+  },
+  {
+   "w": "Selama",
+   "t": 8.94
+  },
+  {
+   "w": "1",
+   "t": 9.4
+  },
+  {
+   "w": "tahun",
+   "t": 9.6
+  },
+  {
+   "w": "setengah",
+   "t": 9.8
+  },
+  {
+   "w": "ya.",
+   "t": 10.26
+  },
+  {
+   "w": "1,5",
+   "t": 10.3
+  },
+  {
+   "w": "juta.",
+   "t": 10.84
+  },
+  {
+   "w": "Iya.",
+   "t": 11.32
+  },
+  {
+   "w": "Tapi",
+   "t": 11.5
+  },
+  {
+   "w": "ketika",
+   "t": 11.74
+  },
+  {
+   "w": "aku",
+   "t": 12.56
+  },
+  {
+   "w": "bergabung",
+   "t": 12.8
+  },
+  {
+   "w": "di",
+   "t": 13.18
+  },
+  {
+   "w": "affiliate",
+   "t": 13.44
+  },
+  {
+   "w": "DANA",
+   "t": 14.02
+  },
+  {
+   "w": "bisnis",
+   "t": 14.24
+  },
+  {
+   "w": "model",
+   "t": 14.64
+  },
+  {
+   "w": "konten",
+   "t": 15.34
+  },
+  {
+   "w": "dari",
+   "t": 15.8
+  },
+  {
+   "w": "rumah",
+   "t": 16.04
+  },
+  {
+   "w": "itu",
+   "t": 16.3
+  },
+  {
+   "w": "aku",
+   "t": 17.1
+  },
+  {
+   "w": "bisa",
+   "t": 17.44
+  },
+  {
+   "w": "sampai",
+   "t": 18.04
+  },
+  {
+   "w": "100",
+   "t": 20.14
+  },
+  {
+   "w": "juta",
+   "t": 20.86
+  },
+  {
+   "w": "pertama",
+   "t": 21.36
+  },
+  {
+   "w": "aku",
+   "t": 21.94
+  },
+  {
+   "w": "dari",
+   "t": 22.46
+  },
+  {
+   "w": "konten.",
+   "t": 22.86
+  },
+  {
+   "w": "Itu",
+   "t": 23.42
+  },
+  {
+   "w": "dalam",
+   "t": 23.78
+  },
+  {
+   "w": "sekitar",
+   "t": 24.1
+  },
+  {
+   "w": "waktu",
+   "t": 24.56
+  },
+  {
+   "w": "gak",
+   "t": 24.7
+  },
+  {
+   "w": "sampai",
+   "t": 25.78
+  },
+  {
+   "w": "setahun",
+   "t": 26.1
+  },
+  {
+   "w": "cuma",
+   "t": 26.44
+  },
+  {
+   "w": "5",
+   "t": 26.66
+  },
+  {
+   "w": "sampai",
+   "t": 27.0
+  },
+  {
+   "w": "6",
+   "t": 27.3
+  },
+  {
+   "w": "bulan.",
+   "t": 27.74
+  },
+  {
+   "w": "gak",
+   "t": 28.16
+  },
+  {
+   "w": "hanya",
+   "t": 28.42
+  },
+  {
+   "w": "buat",
+   "t": 28.6
+  },
+  {
+   "w": "Sobat",
+   "t": 28.78
+  },
+  {
+   "w": "DANA",
+   "t": 29.02
+  },
+  {
+   "w": "kak,",
+   "t": 29.26
+  },
+  {
+   "w": "jadi",
+   "t": 29.92
+  },
+  {
+   "w": "siapa",
+   "t": 30.28
+  },
+  {
+   "w": "pun",
+   "t": 31.02
+  },
+  {
+   "w": "bisa,",
+   "t": 31.26
+  },
+  {
+   "w": "siapa",
+   "t": 31.76
+  },
+  {
+   "w": "pun",
+   "t": 32.26
+  },
+  {
+   "w": "bisa",
+   "t": 32.46
+  },
+  {
+   "w": "ikut,",
+   "t": 32.68
+  },
+  {
+   "w": "itu",
+   "t": 33.36
+  },
+  {
+   "w": "semuanya",
+   "t": 33.58
+  },
+  {
+   "w": "ada",
+   "t": 34.24
+  },
+  {
+   "w": "di",
+   "t": 34.38
+  },
+  {
+   "w": "fiturnya,",
+   "t": 34.54
+  },
+  {
+   "w": "ada",
+   "t": 35.14
+  },
+  {
+   "w": "di",
+   "t": 35.2
+  },
+  {
+   "w": "DANA",
+   "t": 35.54
+  },
+  {
+   "w": "nya",
+   "t": 36.36
+  },
+  {
+   "w": "sih,",
+   "t": 36.54
+  },
+  {
+   "w": "jadi",
+   "t": 36.74
+  },
+  {
+   "w": "bisa",
+   "t": 36.86
+  },
+  {
+   "w": "daftar",
+   "t": 37.06
+  },
+  {
+   "w": "mandiri",
+   "t": 37.58
+  },
+  {
+   "w": "disitu.",
+   "t": 38.2
+  }
+ ]
+}
