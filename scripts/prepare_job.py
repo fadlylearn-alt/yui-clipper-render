@@ -85,7 +85,9 @@ def drawtext(seg: dict, idx: int, workdir: pathlib.Path) -> str:
     txt.write_text("\n".join(text["lines"]))
     font = ROOT / "public" / "fonts" / "Inter.ttf"
     size = int(text.get("fontSize", 54))
-    y = "170" if text.get("position", "top") == "top" else "h-text_h-430"
+    if H < 1000:
+        size = min(size, 40)
+    y = ("170" if H >= 1000 else "24") if text.get("position", "top") == "top" else ("h-text_h-430" if H >= 1000 else "h-text_h-24")
     return (
         f",drawtext=fontfile='{font}':textfile='{txt}'"
         f":fontsize={size}:fontcolor=white:line_spacing=14"
@@ -94,7 +96,10 @@ def drawtext(seg: dict, idx: int, workdir: pathlib.Path) -> str:
     )
 
 
-def montage(segments: list) -> None:
+def montage(segments: list, canvas=None) -> None:
+    global W, H
+    if canvas:
+        W, H = int(canvas[0]), int(canvas[1])
     workdir = ROOT / "public" / "segments"
     workdir.mkdir(parents=True, exist_ok=True)
     inputs: list[str] = []
@@ -103,10 +108,16 @@ def montage(segments: list) -> None:
     input_idx = 0
 
     for i, seg in enumerate(segments):
-        url = seg["url"]
         ext = ".jpg" if seg.get("type") == "photo" else ".mp4"
-        src = workdir / f"seg{i}{ext}"
-        download(url, src)
+        if seg.get("file"):
+            # File segmen ikut ter-upload ke repo (path relatif root repo),
+            # untuk materi tanpa URL unduhan langsung.
+            src = ROOT / seg["file"]
+            if not src.exists():
+                raise SystemExit(f"File segmen tidak ada di repo: {seg['file']}")
+        else:
+            src = workdir / f"seg{i}{ext}"
+            download(seg["url"], src)
         dur = float(seg["duration"])
         start = float(seg.get("start", 0))
         text_fx = drawtext(seg, i, workdir)
@@ -148,7 +159,8 @@ def montage(segments: list) -> None:
                 f"[{input_idx}:v]trim=start=0:end={dur},"
                 f"setpts=PTS-STARTPTS,"
                 f"scale={W}:{H}:force_original_aspect_ratio=increase,"
-                f"crop={W}:{H},fps={FPS},setsar=1,format=yuv420p{text_fx}[v{i}]"
+                f"crop={W}:{H}:x='(iw-ow)*{float(seg.get('cropX', 0.5))}':y='(ih-oh)/2',"
+                f"fps={FPS},setsar=1,format=yuv420p{text_fx}[v{i}]"
             )
             if has_audio:
                 vol = "0" if seg.get("mute") else "1"
@@ -194,7 +206,7 @@ def main() -> None:
             download(url, dest)
 
     if job.get("segments"):
-        montage(job["segments"])
+        montage(job["segments"], job.get("canvas"))
     else:
         download(job["clipUrl"], ROOT / "public" / "clip.mp4")
 
