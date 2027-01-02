@@ -1,0 +1,521 @@
+{
+ "canvas": [
+  1280,
+  720
+ ],
+ "segments": [
+  {
+   "type": "video",
+   "file": "jobs/samuel-1/segments/cepat-kaya.mp4",
+   "start": 0,
+   "duration": 11.05,
+   "cropX": 0.5
+  },
+  {
+   "type": "video",
+   "file": "jobs/samuel-1/segments/proses.mp4",
+   "start": 0,
+   "duration": 5.7,
+   "cropX": 0.5
+  },
+  {
+   "type": "video",
+   "file": "jobs/samuel-1/segments/brexit.mp4",
+   "start": 0,
+   "duration": 26.4,
+   "cropX": 0.5
+  },
+  {
+   "type": "photo",
+   "file": "jobs/samuel-1/segments/cta.jpg",
+   "duration": 4.0,
+   "zoom": false
+  }
+ ],
+ "musicUrl": "",
+ "config": {
+  "style": "simple-mono",
+  "hookTitle": "14 tahun jatuh bangun, bukan instan",
+  "hookAccent": "jatuh bangun",
+  "hookSubtitle": "Cenli Yani · proses 14 tahun",
+  "showLabel": "DIDIMAX",
+  "episodeLabel": "CENLI YANI",
+  "speakerName": "",
+  "speakerRole": "",
+  "footerCredit": "",
+  "credit": "",
+  "endingQuote": "Belajar trading bersama Cenli Yani",
+  "endingAccent": "Cenli Yani",
+  "durationSec": 47.15,
+  "emphasisWords": [
+   "cepat",
+   "kaya",
+   "14",
+   "tahun",
+   "Brexit",
+   "MC"
+  ],
+  "crop": {
+   "wideRanges": [],
+   "wideScale": 1.85,
+   "origin": "50% 45%",
+   "x": 0.5,
+   "scale": 1
+  },
+  "assets": [
+   {
+    "type": "quote",
+    "from": 11.5,
+    "to": 17.0,
+    "title": "Proses 14 tahun jatuh bangun",
+    "label": "CENLI YANI"
+   }
+  ]
+ },
+ "words": [
+  {
+   "w": "Aku",
+   "t": 0.4
+  },
+  {
+   "w": "takutnya",
+   "t": 0.6
+  },
+  {
+   "w": "mereka",
+   "t": 1.0
+  },
+  {
+   "w": "punya",
+   "t": 1.3
+  },
+  {
+   "w": "punya",
+   "t": 2.0
+  },
+  {
+   "w": "anggapan",
+   "t": 2.2
+  },
+  {
+   "w": "kalau",
+   "t": 2.6
+  },
+  {
+   "w": "trading",
+   "t": 3.6
+  },
+  {
+   "w": "itu",
+   "t": 3.9
+  },
+  {
+   "w": "bisa",
+   "t": 4.1
+  },
+  {
+   "w": "ngebuat",
+   "t": 4.7
+  },
+  {
+   "w": "kita",
+   "t": 5.2
+  },
+  {
+   "w": "cepat",
+   "t": 5.5
+  },
+  {
+   "w": "kaya,",
+   "t": 5.8
+  },
+  {
+   "w": "trading",
+   "t": 6.1
+  },
+  {
+   "w": "itu",
+   "t": 6.5
+  },
+  {
+   "w": "bisa",
+   "t": 6.7
+  },
+  {
+   "w": "jadi",
+   "t": 6.9
+  },
+  {
+   "w": "financial",
+   "t": 7.6
+  },
+  {
+   "w": "freedom",
+   "t": 8.2
+  },
+  {
+   "w": "untuk",
+   "t": 8.6
+  },
+  {
+   "w": "semua",
+   "t": 8.8
+  },
+  {
+   "w": "orang.",
+   "t": 9.0
+  },
+  {
+   "w": "Itu",
+   "t": 9.5
+  },
+  {
+   "w": "salah",
+   "t": 9.6
+  },
+  {
+   "w": "itu.",
+   "t": 9.9
+  },
+  {
+   "w": "Salah",
+   "t": 10.3
+  },
+  {
+   "w": "banget",
+   "t": 10.5
+  },
+  {
+   "w": "Kak.",
+   "t": 10.8
+  },
+  {
+   "w": "Padahal",
+   "t": 11.35
+  },
+  {
+   "w": "tidak",
+   "t": 11.55
+  },
+  {
+   "w": "segampang",
+   "t": 11.75
+  },
+  {
+   "w": "itu.",
+   "t": 12.15
+  },
+  {
+   "w": "Aku",
+   "t": 12.45
+  },
+  {
+   "w": "juga",
+   "t": 12.65
+  },
+  {
+   "w": "melalui",
+   "t": 12.85
+  },
+  {
+   "w": "proses",
+   "t": 13.35
+  },
+  {
+   "w": "14",
+   "t": 13.75
+  },
+  {
+   "w": "tahun",
+   "t": 14.15
+  },
+  {
+   "w": "jatuh",
+   "t": 14.35
+  },
+  {
+   "w": "bangun.",
+   "t": 14.55
+  },
+  {
+   "w": "kayak",
+   "t": 15.95
+  },
+  {
+   "w": "gitu.",
+   "t": 16.15
+  },
+  {
+   "w": "Bisa",
+   "t": 16.35
+  },
+  {
+   "w": "diceritain",
+   "t": 16.55
+  },
+  {
+   "w": "Inggris",
+   "t": 18.35
+  },
+  {
+   "w": "Brexit.",
+   "t": 19.35
+  },
+  {
+   "w": "Itu",
+   "t": 20.45
+  },
+  {
+   "w": "kan",
+   "t": 20.65
+  },
+  {
+   "w": "lagi",
+   "t": 20.75
+  },
+  {
+   "w": "profit",
+   "t": 21.05
+  },
+  {
+   "w": "sebelum",
+   "t": 21.75
+  },
+  {
+   "w": "sebelum",
+   "t": 22.55
+  },
+  {
+   "w": "itu",
+   "t": 22.85
+  },
+  {
+   "w": "terjadi",
+   "t": 23.05
+  },
+  {
+   "w": "aku",
+   "t": 23.35
+  },
+  {
+   "w": "profit",
+   "t": 23.55
+  },
+  {
+   "w": "sampai",
+   "t": 23.85
+  },
+  {
+   "w": "500%.",
+   "t": 24.45
+  },
+  {
+   "w": "Semua",
+   "t": 25.75
+  },
+  {
+   "w": "member",
+   "t": 25.95
+  },
+  {
+   "w": "semuanya",
+   "t": 26.35
+  },
+  {
+   "w": "sama.",
+   "t": 26.65
+  },
+  {
+   "w": "Nah,",
+   "t": 27.05
+  },
+  {
+   "w": "ketika",
+   "t": 27.25
+  },
+  {
+   "w": "Brexit",
+   "t": 27.55
+  },
+  {
+   "w": "itu",
+   "t": 27.95
+  },
+  {
+   "w": "terjadi",
+   "t": 28.15
+  },
+  {
+   "w": "kita",
+   "t": 28.75
+  },
+  {
+   "w": "kan",
+   "t": 28.95
+  },
+  {
+   "w": "tidak",
+   "t": 29.05
+  },
+  {
+   "w": "bisa",
+   "t": 29.25
+  },
+  {
+   "w": "menebak",
+   "t": 29.45
+  },
+  {
+   "w": "ya.",
+   "t": 29.85
+  },
+  {
+   "w": "Nah,",
+   "t": 30.55
+  },
+  {
+   "w": "MC",
+   "t": 30.95
+  },
+  {
+   "w": "lah",
+   "t": 31.15
+  },
+  {
+   "w": "dan",
+   "t": 32.25
+  },
+  {
+   "w": "bukan",
+   "t": 32.55
+  },
+  {
+   "w": "hanya",
+   "t": 32.75
+  },
+  {
+   "w": "aku,",
+   "t": 32.95
+  },
+  {
+   "w": "semua",
+   "t": 33.25
+  },
+  {
+   "w": "trader",
+   "t": 33.55
+  },
+  {
+   "w": "dunia",
+   "t": 33.85
+  },
+  {
+   "w": "MC",
+   "t": 34.15
+  },
+  {
+   "w": "massal",
+   "t": 34.45
+  },
+  {
+   "w": "gara-gara",
+   "t": 34.75
+  },
+  {
+   "w": "Brexit",
+   "t": 35.05
+  },
+  {
+   "w": "yang",
+   "t": 35.45
+  },
+  {
+   "w": "tidak",
+   "t": 35.55
+  },
+  {
+   "w": "bisa",
+   "t": 35.75
+  },
+  {
+   "w": "diprediksi",
+   "t": 35.95
+  },
+  {
+   "w": "ini.",
+   "t": 36.55
+  },
+  {
+   "w": "Oke.",
+   "t": 36.95
+  },
+  {
+   "w": "Jatuh",
+   "t": 37.35
+  },
+  {
+   "w": "bangunnya",
+   "t": 37.55
+  },
+  {
+   "w": "di",
+   "t": 37.85
+  },
+  {
+   "w": "situ.",
+   "t": 37.95
+  },
+  {
+   "w": "Ketika",
+   "t": 38.15
+  },
+  {
+   "w": "uang",
+   "t": 38.55
+  },
+  {
+   "w": "aku",
+   "t": 38.85
+  },
+  {
+   "w": "sudah",
+   "t": 39.15
+  },
+  {
+   "w": "terkumpul",
+   "t": 39.75
+  },
+  {
+   "w": "lumayan",
+   "t": 40.15
+  },
+  {
+   "w": "banyak,",
+   "t": 40.45
+  },
+  {
+   "w": "tiba-tiba",
+   "t": 41.85
+  },
+  {
+   "w": "hilang.",
+   "t": 42.55
+  },
+  {
+   "w": "tuh",
+   "t": 42.75
+  },
+  {
+   "w": "kalau",
+   "t": 42.85
+  },
+  {
+   "w": "boleh",
+   "t": 43.05
+  },
+  {
+   "w": "tahu",
+   "t": 43.15
+  }
+ ]
+}
