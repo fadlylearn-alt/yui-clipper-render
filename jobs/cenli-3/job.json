@@ -1,0 +1,413 @@
+{
+ "canvas": [
+  1280,
+  720
+ ],
+ "segments": [
+  {
+   "type": "video",
+   "file": "jobs/cenli-1/segments/risiko-psikologi.mp4",
+   "start": 0,
+   "duration": 25.5,
+   "cropX": 0.5
+  },
+  {
+   "type": "video",
+   "file": "jobs/cenli-1/segments/risiko-modal.mp4",
+   "start": 0,
+   "duration": 11.8,
+   "cropX": 0.5
+  },
+  {
+   "type": "photo",
+   "file": "jobs/cenli-1/segments/cta.jpg",
+   "duration": 4.0,
+   "zoom": false
+  }
+ ],
+ "musicUrl": "",
+ "config": {
+  "style": "simple-mono",
+  "hookTitle": "Atur risiko, jaga psikologi",
+  "hookAccent": "psikologi",
+  "hookSubtitle": "Cenli Yani · Didimax",
+  "showLabel": "DIDIMAX",
+  "episodeLabel": "CENLI YANI",
+  "speakerName": "",
+  "speakerRole": "",
+  "footerCredit": "",
+  "credit": "",
+  "endingQuote": "Yuk trading bareng Cenli Yani",
+  "endingAccent": "Cenli Yani",
+  "durationSec": 41.3,
+  "emphasisWords": [
+   "risiko",
+   "psikologi",
+   "emosi",
+   "modal",
+   "edukasi"
+  ],
+  "crop": {
+   "wideRanges": [],
+   "wideScale": 1.85,
+   "origin": "50% 45%",
+   "x": 0.5,
+   "scale": 1
+  },
+  "assets": [
+   {
+    "type": "checklist",
+    "from": 14.6,
+    "to": 37.1,
+    "title": "Meminimalkan risiko",
+    "items": [
+     "Money management",
+     "Pemahaman risiko",
+     "Mengatur psikologi"
+    ]
+   }
+  ]
+ },
+ "words": [
+  {
+   "w": "Yang",
+   "t": 0.18
+  },
+  {
+   "w": "namanya",
+   "t": 0.3
+  },
+  {
+   "w": "bisnis",
+   "t": 0.62
+  },
+  {
+   "w": "itu",
+   "t": 1.81
+  },
+  {
+   "w": "akan",
+   "t": 1.98
+  },
+  {
+   "w": "selalu",
+   "t": 2.18
+  },
+  {
+   "w": "ada",
+   "t": 2.42
+  },
+  {
+   "w": "untung",
+   "t": 2.66
+  },
+  {
+   "w": "dan",
+   "t": 2.9
+  },
+  {
+   "w": "rugi,",
+   "t": 3.06
+  },
+  {
+   "w": "termasuk",
+   "t": 3.3
+  },
+  {
+   "w": "dunia",
+   "t": 4.01
+  },
+  {
+   "w": "perdagangan",
+   "t": 4.69
+  },
+  {
+   "w": "berjangka",
+   "t": 5.18
+  },
+  {
+   "w": "seperti",
+   "t": 5.53
+  },
+  {
+   "w": "ini.",
+   "t": 5.85
+  },
+  {
+   "w": "Ada",
+   "t": 6.45
+  },
+  {
+   "w": "loss,",
+   "t": 6.77
+  },
+  {
+   "w": "ada",
+   "t": 7.09
+  },
+  {
+   "w": "keuntungan",
+   "t": 7.41
+  },
+  {
+   "w": "juga.",
+   "t": 8.09
+  },
+  {
+   "w": "Kita",
+   "t": 9.3
+  },
+  {
+   "w": "meminimalisir",
+   "t": 9.5
+  },
+  {
+   "w": "risiko",
+   "t": 10.38
+  },
+  {
+   "w": "kerugiannya",
+   "t": 10.69
+  },
+  {
+   "w": "dengan",
+   "t": 11.34
+  },
+  {
+   "w": "cara",
+   "t": 11.62
+  },
+  {
+   "w": "memberikan",
+   "t": 11.9
+  },
+  {
+   "w": "edukasi",
+   "t": 12.34
+  },
+  {
+   "w": "yang",
+   "t": 12.74
+  },
+  {
+   "w": "intens",
+   "t": 13.1
+  },
+  {
+   "w": "kami",
+   "t": 13.62
+  },
+  {
+   "w": "berikan,",
+   "t": 13.9
+  },
+  {
+   "w": "baik",
+   "t": 14.42
+  },
+  {
+   "w": "itu",
+   "t": 14.66
+  },
+  {
+   "w": "pemahaman",
+   "t": 14.86
+  },
+  {
+   "w": "tentang",
+   "t": 15.38
+  },
+  {
+   "w": "money",
+   "t": 15.65
+  },
+  {
+   "w": "management,",
+   "t": 15.86
+  },
+  {
+   "w": "baik",
+   "t": 16.77
+  },
+  {
+   "w": "itu",
+   "t": 17.01
+  },
+  {
+   "w": "pemahaman",
+   "t": 17.18
+  },
+  {
+   "w": "tentang",
+   "t": 17.78
+  },
+  {
+   "w": "risiko,",
+   "t": 18.1
+  },
+  {
+   "w": "dan",
+   "t": 18.69
+  },
+  {
+   "w": "baik",
+   "t": 18.86
+  },
+  {
+   "w": "itu",
+   "t": 19.06
+  },
+  {
+   "w": "tentang",
+   "t": 19.25
+  },
+  {
+   "w": "pemahaman",
+   "t": 19.89
+  },
+  {
+   "w": "bagaimana",
+   "t": 20.45
+  },
+  {
+   "w": "cara",
+   "t": 20.86
+  },
+  {
+   "w": "mengatur",
+   "t": 21.1
+  },
+  {
+   "w": "psikologi",
+   "t": 21.42
+  },
+  {
+   "w": "agar",
+   "t": 22.5
+  },
+  {
+   "w": "kita",
+   "t": 22.74
+  },
+  {
+   "w": "tidak",
+   "t": 22.94
+  },
+  {
+   "w": "masuk",
+   "t": 23.22
+  },
+  {
+   "w": "ke",
+   "t": 23.54
+  },
+  {
+   "w": "market",
+   "t": 23.66
+  },
+  {
+   "w": "hanya",
+   "t": 23.98
+  },
+  {
+   "w": "dengan",
+   "t": 24.14
+  },
+  {
+   "w": "berdasarkan",
+   "t": 24.38
+  },
+  {
+   "w": "emosi.",
+   "t": 24.86
+  },
+  {
+   "w": "Kami",
+   "t": 25.55
+  },
+  {
+   "w": "menekankan",
+   "t": 25.79
+  },
+  {
+   "w": "pentingnya",
+   "t": 26.39
+  },
+  {
+   "w": "pemahaman",
+   "t": 26.79
+  },
+  {
+   "w": "tentang",
+   "t": 27.35
+  },
+  {
+   "w": "risiko",
+   "t": 27.79
+  },
+  {
+   "w": "pasar,",
+   "t": 28.19
+  },
+  {
+   "w": "kondisi",
+   "t": 28.59
+  },
+  {
+   "w": "pasar,",
+   "t": 28.99
+  },
+  {
+   "w": "mengatur",
+   "t": 29.39
+  },
+  {
+   "w": "modal",
+   "t": 31.47
+  },
+  {
+   "w": "agar",
+   "t": 32.31
+  },
+  {
+   "w": "nasabah",
+   "t": 32.63
+  },
+  {
+   "w": "bisa",
+   "t": 32.99
+  },
+  {
+   "w": "masuk",
+   "t": 34.39
+  },
+  {
+   "w": "transaksi",
+   "t": 34.83
+  },
+  {
+   "w": "dengan",
+   "t": 35.51
+  },
+  {
+   "w": "lebih",
+   "t": 35.87
+  },
+  {
+   "w": "aman",
+   "t": 36.15
+  },
+  {
+   "w": "dan",
+   "t": 36.39
+  },
+  {
+   "w": "lebih",
+   "t": 36.51
+  },
+  {
+   "w": "matang.",
+   "t": 36.71
+  }
+ ]
+}
