@@ -1,0 +1,415 @@
+{
+ "canvas": [
+  1080,
+  608
+ ],
+ "segments": [
+  {
+   "type": "video",
+   "file": "jobs/growlab-1/segments/peak.mp4",
+   "start": 3.3,
+   "duration": 4.0,
+   "cropX": 0.5,
+   "text": {
+    "lines": [
+     "Stok kosong saat peak,",
+     "iklanmu percuma"
+    ],
+    "position": "top",
+    "fontSize": 40
+   }
+  },
+  {
+   "type": "video",
+   "file": "jobs/growlab-1/segments/peak.mp4",
+   "start": 7.3,
+   "duration": 26.0,
+   "cropX": 0.5
+  },
+  {
+   "type": "photo",
+   "file": "jobs/growlab-1/segments/cta-peak.jpg",
+   "duration": 3.8,
+   "zoom": true,
+   "text": {
+    "lines": [
+     "Cari tahu strategi lainnya",
+     "di Podcast Growlab Official",
+     "sekarang!"
+    ],
+    "position": "bottom",
+    "fontSize": 40
+   }
+  }
+ ],
+ "musicUrl": "",
+ "config": {
+  "style": "simple-serif",
+  "hookTitle": "",
+  "hookAccent": "",
+  "hookSubtitle": "",
+  "showLabel": "GROWLAB",
+  "episodeLabel": "",
+  "speakerName": "",
+  "speakerRole": "",
+  "footerCredit": "",
+  "credit": "",
+  "endingQuote": "",
+  "endingAccent": "",
+  "durationSec": 33.8,
+  "emphasisWords": [
+   "forecasting",
+   "peak",
+   "stok",
+   "kosong",
+   "percuma",
+   "orderan"
+  ],
+  "crop": {
+   "wideRanges": [],
+   "wideScale": 1.85,
+   "origin": "50% 45%",
+   "x": 0.5,
+   "scale": 1
+  },
+  "assets": []
+ },
+ "words": [
+  {
+   "w": "Karena",
+   "t": 0.27
+  },
+  {
+   "w": "kalian",
+   "t": 0.47
+  },
+  {
+   "w": "udah",
+   "t": 0.63
+  },
+  {
+   "w": "tahu",
+   "t": 0.79
+  },
+  {
+   "w": "timing-nya",
+   "t": 0.99
+  },
+  {
+   "w": "nih,",
+   "t": 1.43
+  },
+  {
+   "w": "teman-teman",
+   "t": 1.63
+  },
+  {
+   "w": "ya,",
+   "t": 2.03
+  },
+  {
+   "w": "makanya",
+   "t": 2.15
+  },
+  {
+   "w": "kalian",
+   "t": 2.55
+  },
+  {
+   "w": "sebagai",
+   "t": 2.83
+  },
+  {
+   "w": "seller",
+   "t": 3.11
+  },
+  {
+   "w": "juga",
+   "t": 3.43
+  },
+  {
+   "w": "harus",
+   "t": 3.59
+  },
+  {
+   "w": "ngukur",
+   "t": 3.83
+  },
+  {
+   "w": "tuh",
+   "t": 4.15
+  },
+  {
+   "w": "kira-kira",
+   "t": 4.31
+  },
+  {
+   "w": "ya",
+   "t": 4.79
+  },
+  {
+   "w": "stok",
+   "t": 5.27
+  },
+  {
+   "w": "kalian",
+   "t": 5.63
+  },
+  {
+   "w": "ya",
+   "t": 6.11
+  },
+  {
+   "w": "kan,",
+   "t": 6.23
+  },
+  {
+   "w": "operasional",
+   "t": 6.43
+  },
+  {
+   "w": "kalian",
+   "t": 6.99
+  },
+  {
+   "w": "tuh",
+   "t": 7.35
+  },
+  {
+   "w": "apakah",
+   "t": 7.55
+  },
+  {
+   "w": "nanti",
+   "t": 7.87
+  },
+  {
+   "w": "mau",
+   "t": 8.03
+  },
+  {
+   "w": "nambah",
+   "t": 8.23
+  },
+  {
+   "w": "tim",
+   "t": 8.51
+  },
+  {
+   "w": "dan",
+   "t": 8.87
+  },
+  {
+   "w": "sebagainya,",
+   "t": 9.03
+  },
+  {
+   "w": "itu",
+   "t": 9.47
+  },
+  {
+   "w": "harus",
+   "t": 9.59
+  },
+  {
+   "w": "dipikirin",
+   "t": 9.71
+  },
+  {
+   "w": "dulu.",
+   "t": 9.99
+  },
+  {
+   "w": "Iya",
+   "t": 11.13
+  },
+  {
+   "w": "kan?",
+   "t": 11.25
+  },
+  {
+   "w": "Mulai",
+   "t": 11.45
+  },
+  {
+   "w": "forecasting",
+   "t": 11.77
+  },
+  {
+   "w": "dari",
+   "t": 12.57
+  },
+  {
+   "w": "sekarang,",
+   "t": 12.81
+  },
+  {
+   "w": "teman-teman",
+   "t": 13.33
+  },
+  {
+   "w": "ya.",
+   "t": 13.73
+  },
+  {
+   "w": "Jangan",
+   "t": 13.89
+  },
+  {
+   "w": "nunggu",
+   "t": 14.13
+  },
+  {
+   "w": "nanti-nanti",
+   "t": 14.49
+  },
+  {
+   "w": "karena",
+   "t": 15.21
+  },
+  {
+   "w": "kalau",
+   "t": 15.85
+  },
+  {
+   "w": "udah",
+   "t": 16.01
+  },
+  {
+   "w": "kejadian,",
+   "t": 16.21
+  },
+  {
+   "w": "sayang",
+   "t": 17.09
+  },
+  {
+   "w": "banget",
+   "t": 17.57
+  },
+  {
+   "w": "ya",
+   "t": 18.33
+  },
+  {
+   "w": "ketika",
+   "t": 18.89
+  },
+  {
+   "w": "momennya",
+   "t": 19.29
+  },
+  {
+   "w": "peak,",
+   "t": 19.77
+  },
+  {
+   "w": "ternyata",
+   "t": 20.37
+  },
+  {
+   "w": "kalian",
+   "t": 20.73
+  },
+  {
+   "w": "enggak",
+   "t": 21.05
+  },
+  {
+   "w": "bisa",
+   "t": 21.49
+  },
+  {
+   "w": "ngejar",
+   "t": 21.73
+  },
+  {
+   "w": "orderannya.",
+   "t": 22.05
+  },
+  {
+   "w": "Ternyata",
+   "t": 22.81
+  },
+  {
+   "w": "stok",
+   "t": 23.13
+  },
+  {
+   "w": "kalian",
+   "t": 23.45
+  },
+  {
+   "w": "kosong.",
+   "t": 23.77
+  },
+  {
+   "w": "Percuma",
+   "t": 24.37
+  },
+  {
+   "w": "ngiklan",
+   "t": 25.05
+  },
+  {
+   "w": "ya,",
+   "t": 25.49
+  },
+  {
+   "w": "percuma",
+   "t": 25.73
+  },
+  {
+   "w": "belajar",
+   "t": 26.13
+  },
+  {
+   "w": "iklan",
+   "t": 26.41
+  },
+  {
+   "w": "dan",
+   "t": 26.73
+  },
+  {
+   "w": "sebagainya",
+   "t": 26.85
+  },
+  {
+   "w": "kalau",
+   "t": 27.25
+  },
+  {
+   "w": "ternyata",
+   "t": 27.49
+  },
+  {
+   "w": "ya",
+   "t": 27.81
+  },
+  {
+   "w": "bisnis",
+   "t": 28.05
+  },
+  {
+   "w": "kalian",
+   "t": 28.29
+  },
+  {
+   "w": "enggak",
+   "t": 28.53
+  },
+  {
+   "w": "mampu",
+   "t": 28.73
+  },
+  {
+   "w": "dikasih",
+   "t": 29.09
+  },
+  {
+   "w": "orderan.",
+   "t": 29.41
+  }
+ ]
+}
