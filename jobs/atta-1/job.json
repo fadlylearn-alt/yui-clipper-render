@@ -1,0 +1,506 @@
+{
+ "canvas": [
+  1280,
+  720
+ ],
+ "segments": [
+  {
+   "type": "video",
+   "file": "jobs/atta-1/segments/sales.mp4",
+   "start": 0,
+   "duration": 5.8,
+   "cropX": 0.5
+  },
+  {
+   "type": "video",
+   "file": "jobs/atta-1/segments/modal.mp4",
+   "start": 0,
+   "duration": 14.72,
+   "cropX": 0.5
+  },
+  {
+   "type": "video",
+   "file": "jobs/atta-1/segments/habis.mp4",
+   "start": 0,
+   "duration": 20.84,
+   "cropX": 0.5
+  },
+  {
+   "type": "photo",
+   "file": "jobs/atta-1/segments/cta.jpg",
+   "duration": 4.0,
+   "zoom": false
+  }
+ ],
+ "musicUrl": "",
+ "config": {
+  "style": "simple-serif",
+  "hookTitle": "Sales HP, duit kuliah habis di trading",
+  "hookAccent": "duit kuliah",
+  "hookSubtitle": "Cenli Yani · kisah awal trading",
+  "showLabel": "DIDIMAX",
+  "episodeLabel": "CENLI YANI",
+  "speakerName": "",
+  "speakerRole": "",
+  "footerCredit": "",
+  "credit": "",
+  "endingQuote": "Belajar Trading Sama Cenli Yani",
+  "endingAccent": "Cenli Yani",
+  "durationSec": 45.36,
+  "emphasisWords": [
+   "sales",
+   "50",
+   "juta",
+   "otodidak",
+   "loss",
+   "habis",
+   "gambling"
+  ],
+  "crop": {
+   "wideRanges": [],
+   "wideScale": 1.85,
+   "origin": "50% 45%",
+   "x": 0.5,
+   "scale": 1
+  },
+  "assets": [
+   {
+    "type": "quote",
+    "from": 21.5,
+    "to": 27.5,
+    "title": "Seminggu profit, sehari habis total",
+    "label": "CENLI YANI"
+   }
+  ]
+ },
+ "words": [
+  {
+   "w": "sales",
+   "t": 0.0
+  },
+  {
+   "w": "handphone",
+   "t": 0.88
+  },
+  {
+   "w": "nih.",
+   "t": 1.2
+  },
+  {
+   "w": "Dulu",
+   "t": 1.84
+  },
+  {
+   "w": "aku",
+   "t": 2.0
+  },
+  {
+   "w": "sales",
+   "t": 2.12
+  },
+  {
+   "w": "handphone",
+   "t": 2.32
+  },
+  {
+   "w": "di",
+   "t": 2.56
+  },
+  {
+   "w": "BEC.",
+   "t": 2.64
+  },
+  {
+   "w": "Oke.",
+   "t": 3.4
+  },
+  {
+   "w": "Bandung",
+   "t": 3.72
+  },
+  {
+   "w": "Electronic",
+   "t": 4.04
+  },
+  {
+   "w": "Center.",
+   "t": 4.44
+  },
+  {
+   "w": "Aku",
+   "t": 5.8
+  },
+  {
+   "w": "masuk",
+   "t": 5.96
+  },
+  {
+   "w": "dengan",
+   "t": 6.4
+  },
+  {
+   "w": "uang",
+   "t": 6.84
+  },
+  {
+   "w": "modal",
+   "t": 7.16
+  },
+  {
+   "w": "50",
+   "t": 8.0
+  },
+  {
+   "w": "juta.",
+   "t": 8.4
+  },
+  {
+   "w": "Enggak",
+   "t": 9.24
+  },
+  {
+   "w": "di-guide,",
+   "t": 9.48
+  },
+  {
+   "w": "enggak",
+   "t": 10.16
+  },
+  {
+   "w": "dibimbing",
+   "t": 10.44
+  },
+  {
+   "w": "dan",
+   "t": 11.16
+  },
+  {
+   "w": "aku",
+   "t": 11.36
+  },
+  {
+   "w": "tuh",
+   "t": 11.6
+  },
+  {
+   "w": "otodidak",
+   "t": 12.2
+  },
+  {
+   "w": "awalnya.",
+   "t": 13.12
+  },
+  {
+   "w": "Semua",
+   "t": 13.68
+  },
+  {
+   "w": "belajar",
+   "t": 13.92
+  },
+  {
+   "w": "sendiri?",
+   "t": 14.2
+  },
+  {
+   "w": "Iya,",
+   "t": 14.68
+  },
+  {
+   "w": "yang",
+   "t": 15.0
+  },
+  {
+   "w": "penting",
+   "t": 15.16
+  },
+  {
+   "w": "aku",
+   "t": 15.4
+  },
+  {
+   "w": "tahu",
+   "t": 15.56
+  },
+  {
+   "w": "kelas",
+   "t": 15.92
+  },
+  {
+   "w": "siapapun?",
+   "t": 16.16
+  },
+  {
+   "w": "Enggak",
+   "t": 16.68
+  },
+  {
+   "w": "pernah.",
+   "t": 16.72
+  },
+  {
+   "w": "Yang",
+   "t": 17.64
+  },
+  {
+   "w": "penting",
+   "t": 17.72
+  },
+  {
+   "w": "aku",
+   "t": 17.92
+  },
+  {
+   "w": "tahu",
+   "t": 18.12
+  },
+  {
+   "w": "itu",
+   "t": 18.32
+  },
+  {
+   "w": "klik",
+   "t": 18.56
+  },
+  {
+   "w": "buy",
+   "t": 18.8
+  },
+  {
+   "w": "sell",
+   "t": 19.0
+  },
+  {
+   "w": "aja.",
+   "t": 19.24
+  },
+  {
+   "w": "Oke.",
+   "t": 20.24
+  },
+  {
+   "w": "1",
+   "t": 20.52
+  },
+  {
+   "w": "minggu",
+   "t": 20.72
+  },
+  {
+   "w": "profit",
+   "t": 20.92
+  },
+  {
+   "w": "1",
+   "t": 21.84
+  },
+  {
+   "w": "hari",
+   "t": 22.08
+  },
+  {
+   "w": "langsung",
+   "t": 22.24
+  },
+  {
+   "w": "loss,",
+   "t": 22.52
+  },
+  {
+   "w": "habis",
+   "t": 22.84
+  },
+  {
+   "w": "total",
+   "t": 23.08
+  },
+  {
+   "w": "dengan",
+   "t": 23.36
+  },
+  {
+   "w": "modal-modalnya.",
+   "t": 23.56
+  },
+  {
+   "w": "Langsung",
+   "t": 24.72
+  },
+  {
+   "w": "hilang",
+   "t": 25.04
+  },
+  {
+   "w": "semuanya?",
+   "t": 25.28
+  },
+  {
+   "w": "Langsung",
+   "t": 25.8
+  },
+  {
+   "w": "hilang.",
+   "t": 26.04
+  },
+  {
+   "w": "Karena",
+   "t": 27.0
+  },
+  {
+   "w": "anggapannya,",
+   "t": 27.24
+  },
+  {
+   "w": "\"Ah,",
+   "t": 27.96
+  },
+  {
+   "w": "gua",
+   "t": 28.12
+  },
+  {
+   "w": "udah",
+   "t": 28.4
+  },
+  {
+   "w": "pinter",
+   "t": 28.64
+  },
+  {
+   "w": "trading,",
+   "t": 28.96
+  },
+  {
+   "w": "gua",
+   "t": 29.44
+  },
+  {
+   "w": "enggak",
+   "t": 29.6
+  },
+  {
+   "w": "butuh",
+   "t": 29.84
+  },
+  {
+   "w": "siapapun,",
+   "t": 30.16
+  },
+  {
+   "w": "gua",
+   "t": 30.72
+  },
+  {
+   "w": "udah",
+   "t": 30.84
+  },
+  {
+   "w": "jago",
+   "t": 31.0
+  },
+  {
+   "w": "trading.",
+   "t": 31.28
+  },
+  {
+   "w": "Ternyata",
+   "t": 31.6
+  },
+  {
+   "w": "skema",
+   "t": 33.6
+  },
+  {
+   "w": "yang",
+   "t": 33.96
+  },
+  {
+   "w": "aku",
+   "t": 34.04
+  },
+  {
+   "w": "pakai",
+   "t": 34.24
+  },
+  {
+   "w": "ketika",
+   "t": 34.48
+  },
+  {
+   "w": "aku",
+   "t": 34.8
+  },
+  {
+   "w": "trading",
+   "t": 35.0
+  },
+  {
+   "w": "itu",
+   "t": 35.32
+  },
+  {
+   "w": "adalah",
+   "t": 35.44
+  },
+  {
+   "w": "sistem",
+   "t": 35.88
+  },
+  {
+   "w": "judi",
+   "t": 36.2
+  },
+  {
+   "w": "atau",
+   "t": 36.44
+  },
+  {
+   "w": "gambling.",
+   "t": 36.6
+  },
+  {
+   "w": "Jadi",
+   "t": 37.8
+  },
+  {
+   "w": "tebak-tebakan",
+   "t": 37.92
+  },
+  {
+   "w": "buy",
+   "t": 38.6
+  },
+  {
+   "w": "sell",
+   "t": 38.8
+  },
+  {
+   "w": "buy",
+   "t": 39.0
+  },
+  {
+   "w": "sell,",
+   "t": 39.2
+  },
+  {
+   "w": "ternyata",
+   "t": 39.4
+  },
+  {
+   "w": "ya",
+   "t": 40.2
+  },
+  {
+   "w": "enggak",
+   "t": 40.28
+  },
+  {
+   "w": "seperti",
+   "t": 40.48
+  },
+  {
+   "w": "itu.",
+   "t": 40.76
+  }
+ ]
+}
