@@ -1,0 +1,365 @@
+{
+ "canvas": [
+  1080,
+  608
+ ],
+ "segments": [
+  {
+   "type": "video",
+   "file": "jobs/growlab-1/segments/produk.mp4",
+   "start": 3.15,
+   "duration": 4.0,
+   "cropX": 0.5,
+   "text": {
+    "lines": [
+     "Judul penuh keyword,",
+     "pembeli malah kabur"
+    ],
+    "position": "top",
+    "fontSize": 40
+   }
+  },
+  {
+   "type": "video",
+   "file": "jobs/growlab-1/segments/produk.mp4",
+   "start": 7.15,
+   "duration": 30.3,
+   "cropX": 0.5
+  },
+  {
+   "type": "photo",
+   "file": "jobs/growlab-1/segments/cta-produk.jpg",
+   "duration": 3.8,
+   "zoom": true,
+   "text": {
+    "lines": [
+     "Cari tahu strategi lainnya",
+     "di Podcast Growlab Official",
+     "sekarang!"
+    ],
+    "position": "bottom",
+    "fontSize": 40
+   }
+  }
+ ],
+ "musicUrl": "",
+ "config": {
+  "style": "simple-light",
+  "hookTitle": "",
+  "hookAccent": "",
+  "hookSubtitle": "",
+  "showLabel": "GROWLAB",
+  "episodeLabel": "",
+  "speakerName": "",
+  "speakerRole": "",
+  "footerCredit": "",
+  "credit": "",
+  "endingQuote": "",
+  "endingAccent": "",
+  "durationSec": 38.1,
+  "emphasisWords": [
+   "keyword-keyword",
+   "pembeli",
+   "judulnya",
+   "ngeklik"
+  ],
+  "crop": {
+   "wideRanges": [],
+   "wideScale": 1.85,
+   "origin": "50% 45%",
+   "x": 0.5,
+   "scale": 1
+  },
+  "assets": []
+ },
+ "words": [
+  {
+   "w": "Jadi",
+   "t": 0.14
+  },
+  {
+   "w": "judul",
+   "t": 0.74
+  },
+  {
+   "w": "produknya",
+   "t": 1.24
+  },
+  {
+   "w": "itu",
+   "t": 1.74
+  },
+  {
+   "w": "penuh",
+   "t": 2.34
+  },
+  {
+   "w": "sama",
+   "t": 2.64
+  },
+  {
+   "w": "keyword-keyword",
+   "t": 3.34
+  },
+  {
+   "w": "yang",
+   "t": 4.64
+  },
+  {
+   "w": "dipaksa",
+   "t": 5.04
+  },
+  {
+   "w": "buat",
+   "t": 5.74
+  },
+  {
+   "w": "dimasukin",
+   "t": 5.94
+  },
+  {
+   "w": "di",
+   "t": 6.64
+  },
+  {
+   "w": "judulnya",
+   "t": 7.24
+  },
+  {
+   "w": "itu.",
+   "t": 7.64
+  },
+  {
+   "w": "Kayak",
+   "t": 8.54
+  },
+  {
+   "w": "contohnya",
+   "t": 8.64
+  },
+  {
+   "w": "ya",
+   "t": 9.14
+  },
+  {
+   "w": "jaket",
+   "t": 10.14
+  },
+  {
+   "w": "pria",
+   "t": 10.54
+  },
+  {
+   "w": "hoodie",
+   "t": 11.24
+  },
+  {
+   "w": "distro",
+   "t": 11.74
+  },
+  {
+   "w": "murah",
+   "t": 12.34
+  },
+  {
+   "w": "keren",
+   "t": 12.94
+  },
+  {
+   "w": "tebal",
+   "t": 13.34
+  },
+  {
+   "w": "bahan",
+   "t": 13.84
+  },
+  {
+   "w": "fleece",
+   "t": 14.24
+  },
+  {
+   "w": "premium",
+   "t": 15.04
+  },
+  {
+   "w": "anti",
+   "t": 15.64
+  },
+  {
+   "w": "dingin",
+   "t": 15.94
+  },
+  {
+   "w": "terlaris.",
+   "t": 16.34
+  },
+  {
+   "w": "Kalau",
+   "t": 17.74
+  },
+  {
+   "w": "kalian",
+   "t": 17.94
+  },
+  {
+   "w": "dengar",
+   "t": 18.24
+  },
+  {
+   "w": "tadi",
+   "t": 18.64
+  },
+  {
+   "w": "aku",
+   "t": 18.84
+  },
+  {
+   "w": "ngucapin",
+   "t": 18.94
+  },
+  {
+   "w": "apa",
+   "t": 19.34
+  },
+  {
+   "w": "kan",
+   "t": 19.84
+  },
+  {
+   "w": "bahasanya",
+   "t": 20.34
+  },
+  {
+   "w": "bukan",
+   "t": 20.84
+  },
+  {
+   "w": "kayak",
+   "t": 21.24
+  },
+  {
+   "w": "bahasa",
+   "t": 21.54
+  },
+  {
+   "w": "yang",
+   "t": 22.04
+  },
+  {
+   "w": "biasa",
+   "t": 22.84
+  },
+  {
+   "w": "didengar",
+   "t": 23.24
+  },
+  {
+   "w": "sama",
+   "t": 23.54
+  },
+  {
+   "w": "manusia",
+   "t": 23.74
+  },
+  {
+   "w": "dan",
+   "t": 24.54
+  },
+  {
+   "w": "masalahnya",
+   "t": 24.74
+  },
+  {
+   "w": "pembeli",
+   "t": 25.64
+  },
+  {
+   "w": "kalian",
+   "t": 25.94
+  },
+  {
+   "w": "itu",
+   "t": 26.54
+  },
+  {
+   "w": "juga",
+   "t": 26.74
+  },
+  {
+   "w": "baca",
+   "t": 27.04
+  },
+  {
+   "w": "judul",
+   "t": 27.44
+  },
+  {
+   "w": "produk",
+   "t": 27.74
+  },
+  {
+   "w": "kalian.",
+   "t": 28.04
+  },
+  {
+   "w": "Kalau",
+   "t": 28.74
+  },
+  {
+   "w": "judulnya",
+   "t": 28.94
+  },
+  {
+   "w": "itu",
+   "t": 29.44
+  },
+  {
+   "w": "enggak",
+   "t": 29.54
+  },
+  {
+   "w": "masuk",
+   "t": 29.74
+  },
+  {
+   "w": "di",
+   "t": 30.04
+  },
+  {
+   "w": "kepala",
+   "t": 30.14
+  },
+  {
+   "w": "mereka",
+   "t": 30.54
+  },
+  {
+   "w": "ya",
+   "t": 31.14
+  },
+  {
+   "w": "mereka",
+   "t": 31.94
+  },
+  {
+   "w": "enggak",
+   "t": 32.64
+  },
+  {
+   "w": "akan",
+   "t": 32.94
+  },
+  {
+   "w": "ngeklik",
+   "t": 33.14
+  },
+  {
+   "w": "produk",
+   "t": 33.44
+  },
+  {
+   "w": "kalian.",
+   "t": 33.64
+  }
+ ]
+}
