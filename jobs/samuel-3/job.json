@@ -1,0 +1,453 @@
+{
+ "canvas": [
+  1280,
+  720
+ ],
+ "segments": [
+  {
+   "type": "video",
+   "file": "jobs/samuel-3/segments/uang-dingin.mp4",
+   "start": 0,
+   "duration": 42.05,
+   "cropX": 0.5
+  },
+  {
+   "type": "photo",
+   "file": "jobs/samuel-3/segments/cta.jpg",
+   "duration": 4.0,
+   "zoom": false
+  }
+ ],
+ "musicUrl": "",
+ "config": {
+  "style": "simple-light",
+  "hookTitle": "Trading bukan buat bayar hutang",
+  "hookAccent": "bayar hutang",
+  "hookSubtitle": "Cenli Yani · risiko yang harus dipahami",
+  "showLabel": "DIDIMAX",
+  "episodeLabel": "CENLI YANI",
+  "speakerName": "",
+  "speakerRole": "",
+  "footerCredit": "",
+  "credit": "",
+  "endingQuote": "Belajar trading bersama Cenli Yani",
+  "endingAccent": "Cenli Yani",
+  "durationSec": 46.05,
+  "emphasisWords": [
+   "hutang",
+   "risiko",
+   "psikologi",
+   "kebutuhan"
+  ],
+  "crop": {
+   "wideRanges": [],
+   "wideScale": 1.85,
+   "origin": "50% 45%",
+   "x": 0.5,
+   "scale": 1
+  },
+  "assets": [
+   {
+    "type": "quote",
+    "from": 24.0,
+    "to": 30.0,
+    "title": "Hanya uang yang siap dirisikokan",
+    "label": "CENLI YANI"
+   }
+  ]
+ },
+ "words": [
+  {
+   "w": "Trading",
+   "t": 0.06
+  },
+  {
+   "w": "itu",
+   "t": 0.36
+  },
+  {
+   "w": "bukan",
+   "t": 0.56
+  },
+  {
+   "w": "untuk",
+   "t": 0.96
+  },
+  {
+   "w": "membayar",
+   "t": 2.06
+  },
+  {
+   "w": "hutang",
+   "t": 2.46
+  },
+  {
+   "w": "karena",
+   "t": 2.86
+  },
+  {
+   "w": "kalau",
+   "t": 3.06
+  },
+  {
+   "w": "misalnya",
+   "t": 3.15
+  },
+  {
+   "w": "trading",
+   "t": 3.46
+  },
+  {
+   "w": "untuk",
+   "t": 3.86
+  },
+  {
+   "w": "membayar",
+   "t": 4.15
+  },
+  {
+   "w": "hutang",
+   "t": 4.46
+  },
+  {
+   "w": "nih",
+   "t": 5.06
+  },
+  {
+   "w": "ya,",
+   "t": 5.26
+  },
+  {
+   "w": "Kak.",
+   "t": 5.36
+  },
+  {
+   "w": "Kita",
+   "t": 6.36
+  },
+  {
+   "w": "bukan",
+   "t": 6.46
+  },
+  {
+   "w": "hanya",
+   "t": 6.76
+  },
+  {
+   "w": "dikejar",
+   "t": 6.96
+  },
+  {
+   "w": "sama",
+   "t": 7.36
+  },
+  {
+   "w": "harus",
+   "t": 8.96
+  },
+  {
+   "w": "membayar",
+   "t": 9.26
+  },
+  {
+   "w": "hutangnya",
+   "t": 9.56
+  },
+  {
+   "w": "karena",
+   "t": 9.96
+  },
+  {
+   "w": "kita",
+   "t": 10.15
+  },
+  {
+   "w": "juga",
+   "t": 10.36
+  },
+  {
+   "w": "harus",
+   "t": 10.65
+  },
+  {
+   "w": "belajar",
+   "t": 11.46
+  },
+  {
+   "w": "ketidakpastian",
+   "t": 11.96
+  },
+  {
+   "w": "market.",
+   "t": 12.65
+  },
+  {
+   "w": "Udah",
+   "t": 13.36
+  },
+  {
+   "w": "psikologinya",
+   "t": 13.86
+  },
+  {
+   "w": "pasti",
+   "t": 14.56
+  },
+  {
+   "w": "dihantamnya",
+   "t": 14.76
+  },
+  {
+   "w": "udah",
+   "t": 15.36
+  },
+  {
+   "w": "double",
+   "t": 15.56
+  },
+  {
+   "w": "gitu.",
+   "t": 15.86
+  },
+  {
+   "w": "Hm.",
+   "t": 16.36
+  },
+  {
+   "w": "Jadi",
+   "t": 16.96
+  },
+  {
+   "w": "aku",
+   "t": 17.06
+  },
+  {
+   "w": "enggak",
+   "t": 17.26
+  },
+  {
+   "w": "aku",
+   "t": 17.96
+  },
+  {
+   "w": "pengennya",
+   "t": 18.15
+  },
+  {
+   "w": "gitu",
+   "t": 18.36
+  },
+  {
+   "w": "loh.",
+   "t": 18.56
+  },
+  {
+   "w": "Trading",
+   "t": 19.65
+  },
+  {
+   "w": "itu",
+   "t": 19.96
+  },
+  {
+   "w": "bukan",
+   "t": 20.15
+  },
+  {
+   "w": "seperti",
+   "t": 20.46
+  },
+  {
+   "w": "itu,",
+   "t": 20.86
+  },
+  {
+   "w": "bukan",
+   "t": 21.26
+  },
+  {
+   "w": "untuk",
+   "t": 21.56
+  },
+  {
+   "w": "membantu",
+   "t": 23.36
+  },
+  {
+   "w": "secara",
+   "t": 23.86
+  },
+  {
+   "w": "finansial.",
+   "t": 24.15
+  },
+  {
+   "w": "Trading",
+   "t": 25.15
+  },
+  {
+   "w": "itu",
+   "t": 25.46
+  },
+  {
+   "w": "hanya",
+   "t": 25.65
+  },
+  {
+   "w": "untuk",
+   "t": 25.76
+  },
+  {
+   "w": "orang-orang",
+   "t": 26.06
+  },
+  {
+   "w": "yang",
+   "t": 26.46
+  },
+  {
+   "w": "memang",
+   "t": 26.56
+  },
+  {
+   "w": "sanggup",
+   "t": 26.96
+  },
+  {
+   "w": "merisikokan",
+   "t": 27.86
+  },
+  {
+   "w": "uang",
+   "t": 29.56
+  },
+  {
+   "w": "yang",
+   "t": 29.86
+  },
+  {
+   "w": "tidak",
+   "t": 30.26
+  },
+  {
+   "w": "mereka",
+   "t": 30.65
+  },
+  {
+   "w": "gunakan",
+   "t": 31.26
+  },
+  {
+   "w": "untuk",
+   "t": 31.65
+  },
+  {
+   "w": "kebutuhan",
+   "t": 31.86
+  },
+  {
+   "w": "sehari-hari",
+   "t": 32.15
+  },
+  {
+   "w": "kayak",
+   "t": 32.76
+  },
+  {
+   "w": "gitu.",
+   "t": 32.86
+  },
+  {
+   "w": "Jadi",
+   "t": 33.15
+  },
+  {
+   "w": "semua",
+   "t": 33.46
+  },
+  {
+   "w": "orang",
+   "t": 33.65
+  },
+  {
+   "w": "yang",
+   "t": 33.86
+  },
+  {
+   "w": "pengen",
+   "t": 34.06
+  },
+  {
+   "w": "trading",
+   "t": 34.26
+  },
+  {
+   "w": "itu",
+   "t": 34.56
+  },
+  {
+   "w": "jangan",
+   "t": 34.86
+  },
+  {
+   "w": "trading",
+   "t": 35.26
+  },
+  {
+   "w": "karena",
+   "t": 35.65
+  },
+  {
+   "w": "mereka",
+   "t": 36.76
+  },
+  {
+   "w": "ingin",
+   "t": 37.06
+  },
+  {
+   "w": "menambah",
+   "t": 37.26
+  },
+  {
+   "w": "penghasilan",
+   "t": 37.56
+  },
+  {
+   "w": "tapi",
+   "t": 38.06
+  },
+  {
+   "w": "ngambil",
+   "t": 38.36
+  },
+  {
+   "w": "uang",
+   "t": 38.86
+  },
+  {
+   "w": "tradingnya",
+   "t": 39.06
+  },
+  {
+   "w": "dari",
+   "t": 39.86
+  },
+  {
+   "w": "kebutuhan",
+   "t": 40.15
+  },
+  {
+   "w": "bulanan",
+   "t": 40.96
+  },
+  {
+   "w": "atau",
+   "t": 41.56
+  },
+  {
+   "w": "harian.",
+   "t": 41.76
+  }
+ ]
+}
