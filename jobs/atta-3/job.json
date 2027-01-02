@@ -1,0 +1,515 @@
+{
+ "canvas": [
+  1280,
+  720
+ ],
+ "segments": [
+  {
+   "type": "video",
+   "file": "jobs/atta-3/segments/bukan-cepat-kaya.mp4",
+   "start": 0,
+   "duration": 41.74,
+   "cropX": 0.5
+  },
+  {
+   "type": "photo",
+   "file": "jobs/atta-3/segments/cta.jpg",
+   "duration": 4.0,
+   "zoom": false
+  }
+ ],
+ "musicUrl": "",
+ "config": {
+  "style": "simple-mono",
+  "hookTitle": "Trading bukan skema cepat kaya",
+  "hookAccent": "cepat kaya",
+  "hookSubtitle": "Cenli Yani · ekspektasi yang benar",
+  "showLabel": "DIDIMAX",
+  "episodeLabel": "CENLI YANI",
+  "speakerName": "",
+  "speakerRole": "",
+  "footerCredit": "",
+  "credit": "",
+  "endingQuote": "Belajar Trading Sama Cenli Yani",
+  "endingAccent": "Cenli Yani",
+  "durationSec": 45.74,
+  "emphasisWords": [
+   "ilmu",
+   "risiko",
+   "cepat",
+   "kaya",
+   "jangka",
+   "panjang"
+  ],
+  "crop": {
+   "wideRanges": [],
+   "wideScale": 1.85,
+   "origin": "50% 45%",
+   "x": 0.5,
+   "scale": 1
+  },
+  "assets": [
+   {
+    "type": "quote",
+    "from": 26.0,
+    "to": 32.0,
+    "title": "Bisnis tambahan jangka panjang",
+    "label": "CENLI YANI"
+   }
+  ]
+ },
+ "words": [
+  {
+   "w": "Tapi",
+   "t": 0.0
+  },
+  {
+   "w": "trading",
+   "t": 0.2
+  },
+  {
+   "w": "itu",
+   "t": 0.48
+  },
+  {
+   "w": "bukan",
+   "t": 0.64
+  },
+  {
+   "w": "untuk",
+   "t": 0.92
+  },
+  {
+   "w": "semua",
+   "t": 1.12
+  },
+  {
+   "w": "orang.",
+   "t": 1.44
+  },
+  {
+   "w": "Karena",
+   "t": 2.8
+  },
+  {
+   "w": "ada",
+   "t": 3.04
+  },
+  {
+   "w": "ilmu",
+   "t": 3.2
+  },
+  {
+   "w": "yang",
+   "t": 3.44
+  },
+  {
+   "w": "harus",
+   "t": 3.56
+  },
+  {
+   "w": "dipelajari,",
+   "t": 3.76
+  },
+  {
+   "w": "ada",
+   "t": 4.92
+  },
+  {
+   "w": "peluang",
+   "t": 5.2
+  },
+  {
+   "w": "yang",
+   "t": 5.68
+  },
+  {
+   "w": "banyak",
+   "t": 5.84
+  },
+  {
+   "w": "dan",
+   "t": 6.16
+  },
+  {
+   "w": "juga",
+   "t": 6.28
+  },
+  {
+   "w": "ada",
+   "t": 6.48
+  },
+  {
+   "w": "risiko",
+   "t": 6.64
+  },
+  {
+   "w": "yang",
+   "t": 6.92
+  },
+  {
+   "w": "besar.",
+   "t": 7.04
+  },
+  {
+   "w": "Makanya",
+   "t": 7.88
+  },
+  {
+   "w": "aku",
+   "t": 8.2
+  },
+  {
+   "w": "bilang",
+   "t": 8.36
+  },
+  {
+   "w": "tidak",
+   "t": 8.6
+  },
+  {
+   "w": "semua",
+   "t": 8.84
+  },
+  {
+   "w": "cocok",
+   "t": 9.28
+  },
+  {
+   "w": "untuk",
+   "t": 9.6
+  },
+  {
+   "w": "dunia",
+   "t": 9.8
+  },
+  {
+   "w": "trading",
+   "t": 10.08
+  },
+  {
+   "w": "karena",
+   "t": 10.72
+  },
+  {
+   "w": "tidak",
+   "t": 10.92
+  },
+  {
+   "w": "semua",
+   "t": 11.16
+  },
+  {
+   "w": "orang",
+   "t": 11.48
+  },
+  {
+   "w": "yang",
+   "t": 11.68
+  },
+  {
+   "w": "pengin",
+   "t": 11.8
+  },
+  {
+   "w": "belajar",
+   "t": 12.08
+  },
+  {
+   "w": "di",
+   "t": 12.36
+  },
+  {
+   "w": "dunia",
+   "t": 12.44
+  },
+  {
+   "w": "trading,",
+   "t": 12.64
+  },
+  {
+   "w": "penginnya",
+   "t": 12.96
+  },
+  {
+   "w": "cepat",
+   "t": 13.32
+  },
+  {
+   "w": "instan",
+   "t": 13.56
+  },
+  {
+   "w": "kan",
+   "t": 13.92
+  },
+  {
+   "w": "profit-nya.",
+   "t": 14.48
+  },
+  {
+   "w": "Orang",
+   "t": 16.68
+  },
+  {
+   "w": "tahu",
+   "t": 17.0
+  },
+  {
+   "w": "kalau",
+   "t": 17.2
+  },
+  {
+   "w": "trading",
+   "t": 17.4
+  },
+  {
+   "w": "itu",
+   "t": 17.68
+  },
+  {
+   "w": "skema",
+   "t": 17.88
+  },
+  {
+   "w": "cepat",
+   "t": 18.24
+  },
+  {
+   "w": "kaya,",
+   "t": 18.48
+  },
+  {
+   "w": "padahal",
+   "t": 18.92
+  },
+  {
+   "w": "itu",
+   "t": 19.24
+  },
+  {
+   "w": "bohong",
+   "t": 19.48
+  },
+  {
+   "w": "banget.",
+   "t": 19.84
+  },
+  {
+   "w": "Itu",
+   "t": 20.68
+  },
+  {
+   "w": "bohong",
+   "t": 20.88
+  },
+  {
+   "w": "banget.",
+   "t": 21.24
+  },
+  {
+   "w": "Itu",
+   "t": 21.6
+  },
+  {
+   "w": "bohong",
+   "t": 21.68
+  },
+  {
+   "w": "banget",
+   "t": 21.92
+  },
+  {
+   "w": "dan",
+   "t": 22.12
+  },
+  {
+   "w": "itu",
+   "t": 22.24
+  },
+  {
+   "w": "bahaya",
+   "t": 22.44
+  },
+  {
+   "w": "banget.",
+   "t": 22.88
+  },
+  {
+   "w": "Sebenarnya",
+   "t": 23.64
+  },
+  {
+   "w": "trading",
+   "t": 24.24
+  },
+  {
+   "w": "adalah",
+   "t": 24.56
+  },
+  {
+   "w": "Trading",
+   "t": 25.84
+  },
+  {
+   "w": "itu",
+   "t": 26.04
+  },
+  {
+   "w": "bisa",
+   "t": 26.2
+  },
+  {
+   "w": "dijadiin",
+   "t": 26.36
+  },
+  {
+   "w": "bisnis",
+   "t": 26.8
+  },
+  {
+   "w": "tambahan",
+   "t": 27.32
+  },
+  {
+   "w": "jangka",
+   "t": 27.84
+  },
+  {
+   "w": "panjang.",
+   "t": 28.16
+  },
+  {
+   "w": "Bisnis",
+   "t": 29.8
+  },
+  {
+   "w": "tambahan",
+   "t": 30.28
+  },
+  {
+   "w": "jangka",
+   "t": 30.8
+  },
+  {
+   "w": "panjang.",
+   "t": 31.24
+  },
+  {
+   "w": "jangka",
+   "t": 32.04
+  },
+  {
+   "w": "panjang.",
+   "t": 32.28
+  },
+  {
+   "w": "Bukan",
+   "t": 32.68
+  },
+  {
+   "w": "bisnis",
+   "t": 32.72
+  },
+  {
+   "w": "yang",
+   "t": 33.08
+  },
+  {
+   "w": "bikin",
+   "t": 33.24
+  },
+  {
+   "w": "kamu",
+   "t": 33.52
+  },
+  {
+   "w": "jadi",
+   "t": 33.76
+  },
+  {
+   "w": "kaya",
+   "t": 33.96
+  },
+  {
+   "w": "raya",
+   "t": 34.2
+  },
+  {
+   "w": "dalam",
+   "t": 34.48
+  },
+  {
+   "w": "waktu",
+   "t": 34.68
+  },
+  {
+   "w": "cepat.",
+   "t": 34.92
+  },
+  {
+   "w": "Bisa",
+   "t": 35.44
+  },
+  {
+   "w": "aja,",
+   "t": 35.88
+  },
+  {
+   "w": "tapi",
+   "t": 36.2
+  },
+  {
+   "w": "tidak",
+   "t": 36.52
+  },
+  {
+   "w": "segampang",
+   "t": 36.96
+  },
+  {
+   "w": "itu.",
+   "t": 37.64
+  },
+  {
+   "w": "Makanya",
+   "t": 39.44
+  },
+  {
+   "w": "aku",
+   "t": 39.64
+  },
+  {
+   "w": "bilang",
+   "t": 39.76
+  },
+  {
+   "w": "trading",
+   "t": 40.36
+  },
+  {
+   "w": "itu",
+   "t": 40.68
+  },
+  {
+   "w": "tidak",
+   "t": 40.84
+  },
+  {
+   "w": "untuk",
+   "t": 41.08
+  },
+  {
+   "w": "semua",
+   "t": 41.24
+  },
+  {
+   "w": "orang,",
+   "t": 41.44
+  },
+  {
+   "w": "kan?",
+   "t": 41.64
+  }
+ ]
+}
