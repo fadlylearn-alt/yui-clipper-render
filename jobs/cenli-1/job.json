@@ -1,0 +1,334 @@
+{
+ "canvas": [
+  1280,
+  720
+ ],
+ "segments": [
+  {
+   "type": "photo",
+   "file": "jobs/cenli-1/segments/award.jpg",
+   "duration": 4.0,
+   "zoom": false
+  },
+  {
+   "type": "video",
+   "file": "jobs/cenli-1/segments/edukasi-kepercayaan.mp4",
+   "start": 0,
+   "duration": 19.8,
+   "cropX": 0.5
+  },
+  {
+   "type": "video",
+   "file": "jobs/cenli-1/segments/edukasi-gratis.mp4",
+   "start": 0,
+   "duration": 8.8,
+   "cropX": 0.5
+  },
+  {
+   "type": "photo",
+   "file": "jobs/cenli-1/segments/cta.jpg",
+   "duration": 4.0,
+   "zoom": false
+  }
+ ],
+ "musicUrl": "",
+ "config": {
+  "style": "simple-serif",
+  "hookTitle": "Edukasi adalah dasar kepercayaan",
+  "hookAccent": "kepercayaan",
+  "hookSubtitle": "Cenli Yani · Best Trading Education",
+  "showLabel": "DIDIMAX",
+  "episodeLabel": "CENLI YANI",
+  "speakerName": "",
+  "speakerRole": "",
+  "footerCredit": "",
+  "credit": "",
+  "endingQuote": "Yuk trading bareng Cenli Yani",
+  "endingAccent": "Cenli Yani",
+  "durationSec": 36.6,
+  "emphasisWords": [
+   "edukasi",
+   "kepercayaan",
+   "gratis",
+   "nasabah"
+  ],
+  "crop": {
+   "wideRanges": [],
+   "wideScale": 1.85,
+   "origin": "50% 45%",
+   "x": 0.5,
+   "scale": 1
+  },
+  "assets": [
+   {
+    "type": "quote",
+    "from": 24.2,
+    "to": 32.4,
+    "title": "Edukasi gratis untuk semua nasabah",
+    "label": "DIDIMAX"
+   }
+  ]
+ },
+ "words": [
+  {
+   "w": "Didimax",
+   "t": 4.17
+  },
+  {
+   "w": "edukasi",
+   "t": 5.17
+  },
+  {
+   "w": "di",
+   "t": 5.69
+  },
+  {
+   "w": "Didimax",
+   "t": 5.77
+  },
+  {
+   "w": "itu",
+   "t": 6.17
+  },
+  {
+   "w": "merupakan",
+   "t": 6.41
+  },
+  {
+   "w": "dasar",
+   "t": 7.85
+  },
+  {
+   "w": "kepercayaan",
+   "t": 8.17
+  },
+  {
+   "w": "nasabah",
+   "t": 8.57
+  },
+  {
+   "w": "ya,",
+   "t": 8.93
+  },
+  {
+   "w": "kalau",
+   "t": 9.25
+  },
+  {
+   "w": "untuk",
+   "t": 9.45
+  },
+  {
+   "w": "Didimax.",
+   "t": 9.65
+  },
+  {
+   "w": "Kami",
+   "t": 10.57
+  },
+  {
+   "w": "ingin",
+   "t": 10.77
+  },
+  {
+   "w": "memberikan",
+   "t": 11.25
+  },
+  {
+   "w": "pemahaman",
+   "t": 11.73
+  },
+  {
+   "w": "bahwa",
+   "t": 12.21
+  },
+  {
+   "w": "jika",
+   "t": 13.21
+  },
+  {
+   "w": "nasabah",
+   "t": 13.53
+  },
+  {
+   "w": "itu",
+   "t": 13.89
+  },
+  {
+   "w": "memahami",
+   "t": 14.09
+  },
+  {
+   "w": "dengan",
+   "t": 14.65
+  },
+  {
+   "w": "baik",
+   "t": 14.93
+  },
+  {
+   "w": "bagaimana",
+   "t": 15.49
+  },
+  {
+   "w": "trading,",
+   "t": 15.89
+  },
+  {
+   "w": "nah",
+   "t": 16.65
+  },
+  {
+   "w": "nasabah",
+   "t": 17.01
+  },
+  {
+   "w": "bisa",
+   "t": 17.37
+  },
+  {
+   "w": "mengambil",
+   "t": 17.53
+  },
+  {
+   "w": "keputusan",
+   "t": 17.81
+  },
+  {
+   "w": "dengan",
+   "t": 18.25
+  },
+  {
+   "w": "baik",
+   "t": 18.49
+  },
+  {
+   "w": "gitu",
+   "t": 18.81
+  },
+  {
+   "w": "loh.",
+   "t": 19.01
+  },
+  {
+   "w": "Dan",
+   "t": 19.85
+  },
+  {
+   "w": "mungkin",
+   "t": 20.29
+  },
+  {
+   "w": "hubungan",
+   "t": 20.97
+  },
+  {
+   "w": "dengan",
+   "t": 21.33
+  },
+  {
+   "w": "perusahaan",
+   "t": 21.53
+  },
+  {
+   "w": "juga",
+   "t": 22.05
+  },
+  {
+   "w": "akan",
+   "t": 22.29
+  },
+  {
+   "w": "terjalin",
+   "t": 22.57
+  },
+  {
+   "w": "cukup",
+   "t": 23.01
+  },
+  {
+   "w": "lama.",
+   "t": 23.25
+  },
+  {
+   "w": "Didimax",
+   "t": 23.96
+  },
+  {
+   "w": "adalah",
+   "t": 24.4
+  },
+  {
+   "w": "satu-satunya",
+   "t": 24.64
+  },
+  {
+   "w": "broker",
+   "t": 25.28
+  },
+  {
+   "w": "yang",
+   "t": 25.71
+  },
+  {
+   "w": "memfokuskan",
+   "t": 25.87
+  },
+  {
+   "w": "diri",
+   "t": 26.51
+  },
+  {
+   "w": "untuk",
+   "t": 26.75
+  },
+  {
+   "w": "memberikan",
+   "t": 26.91
+  },
+  {
+   "w": "edukasi",
+   "t": 27.36
+  },
+  {
+   "w": "secara",
+   "t": 27.8
+  },
+  {
+   "w": "gratis",
+   "t": 28.16
+  },
+  {
+   "w": "kepada",
+   "t": 29.43
+  },
+  {
+   "w": "semua",
+   "t": 29.8
+  },
+  {
+   "w": "nasabah.",
+   "t": 30.36
+  },
+  {
+   "w": "Secara",
+   "t": 30.8
+  },
+  {
+   "w": "gratis",
+   "t": 31.16
+  },
+  {
+   "w": "kepada",
+   "t": 31.48
+  },
+  {
+   "w": "semua",
+   "t": 31.8
+  },
+  {
+   "w": "nasabah.",
+   "t": 32.07
+  }
+ ]
+}
