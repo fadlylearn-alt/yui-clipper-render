@@ -1,0 +1,394 @@
+{
+ "canvas": [
+  1080,
+  608
+ ],
+ "segments": [
+  {
+   "type": "video",
+   "file": "jobs/growlab-1/segments/keuangan.mp4",
+   "start": 3.6,
+   "duration": 4.0,
+   "cropX": 0.5,
+   "text": {
+    "lines": [
+     "Omzet 500 juta itu",
+     "bukan uang pribadimu"
+    ],
+    "position": "top",
+    "fontSize": 40
+   }
+  },
+  {
+   "type": "video",
+   "file": "jobs/growlab-1/segments/keuangan.mp4",
+   "start": 7.6,
+   "duration": 25.75,
+   "cropX": 0.5
+  },
+  {
+   "type": "photo",
+   "file": "jobs/growlab-1/segments/cta-keuangan.jpg",
+   "duration": 3.8,
+   "zoom": true,
+   "text": {
+    "lines": [
+     "Cari tahu strategi lainnya",
+     "di Podcast Growlab Official",
+     "sekarang!"
+    ],
+    "position": "bottom",
+    "fontSize": 40
+   }
+  }
+ ],
+ "musicUrl": "",
+ "config": {
+  "style": "simple-mono",
+  "hookTitle": "",
+  "hookAccent": "",
+  "hookSubtitle": "",
+  "showLabel": "GROWLAB",
+  "episodeLabel": "",
+  "speakerName": "",
+  "speakerRole": "",
+  "footerCredit": "",
+  "credit": "",
+  "endingQuote": "",
+  "endingAccent": "",
+  "durationSec": 33.55,
+  "emphasisWords": [
+   "500",
+   "juta",
+   "bisnismu",
+   "pribadimu",
+   "20"
+  ],
+  "crop": {
+   "wideRanges": [],
+   "wideScale": 1.85,
+   "origin": "50% 45%",
+   "x": 0.5,
+   "scale": 1
+  },
+  "assets": []
+ },
+ "words": [
+  {
+   "w": "Kalau",
+   "t": 0.16
+  },
+  {
+   "w": "orang",
+   "t": 0.36
+  },
+  {
+   "w": "punya",
+   "t": 0.52
+  },
+  {
+   "w": "usaha",
+   "t": 0.8
+  },
+  {
+   "w": "itu",
+   "t": 1.2
+  },
+  {
+   "w": "dia",
+   "t": 2.36
+  },
+  {
+   "w": "menganggap",
+   "t": 2.56
+  },
+  {
+   "w": "orang",
+   "t": 3.36
+  },
+  {
+   "w": "dan",
+   "t": 3.76
+  },
+  {
+   "w": "bisnisnya",
+   "t": 3.92
+  },
+  {
+   "w": "jadi",
+   "t": 4.2
+  },
+  {
+   "w": "satu.",
+   "t": 4.44
+  },
+  {
+   "w": "Ngerti",
+   "t": 5.76
+  },
+  {
+   "w": "enggak?",
+   "t": 5.96
+  },
+  {
+   "w": "Sehingga",
+   "t": 6.16
+  },
+  {
+   "w": "kalau",
+   "t": 7.08
+  },
+  {
+   "w": "ditanya",
+   "t": 7.36
+  },
+  {
+   "w": "uangmu",
+   "t": 8.2
+  },
+  {
+   "w": "berapa?",
+   "t": 8.64
+  },
+  {
+   "w": "Uangku",
+   "t": 9.88
+  },
+  {
+   "w": "ya",
+   "t": 10.36
+  },
+  {
+   "w": "ini",
+   "t": 10.48
+  },
+  {
+   "w": "bisnisku",
+   "t": 10.64
+  },
+  {
+   "w": "bisa",
+   "t": 11.08
+  },
+  {
+   "w": "500",
+   "t": 11.68
+  },
+  {
+   "w": "juta",
+   "t": 12.04
+  },
+  {
+   "w": "sebulan.",
+   "t": 12.28
+  },
+  {
+   "w": "Uangku",
+   "t": 12.88
+  },
+  {
+   "w": "500",
+   "t": 13.28
+  },
+  {
+   "w": "juta.",
+   "t": 13.52
+  },
+  {
+   "w": "Iya.",
+   "t": 14.08
+  },
+  {
+   "w": "Padahal",
+   "t": 14.88
+  },
+  {
+   "w": "enggak,",
+   "t": 15.2
+  },
+  {
+   "w": "uangmu",
+   "t": 15.36
+  },
+  {
+   "w": "enggak",
+   "t": 15.6
+  },
+  {
+   "w": "500",
+   "t": 15.76
+  },
+  {
+   "w": "juta",
+   "t": 16.04
+  },
+  {
+   "w": "itu.",
+   "t": 16.28
+  },
+  {
+   "w": "Iya,",
+   "t": 16.76
+  },
+  {
+   "w": "iya.",
+   "t": 17.04
+  },
+  {
+   "w": "Benar",
+   "t": 17.16
+  },
+  {
+   "w": "kan?",
+   "t": 17.52
+  },
+  {
+   "w": "Itu",
+   "t": 18.16
+  },
+  {
+   "w": "uang",
+   "t": 18.36
+  },
+  {
+   "w": "bisnismu.",
+   "t": 18.68
+  },
+  {
+   "w": "Iya,",
+   "t": 19.52
+  },
+  {
+   "w": "iya.",
+   "t": 19.92
+  },
+  {
+   "w": "Bukan",
+   "t": 20.96
+  },
+  {
+   "w": "uang",
+   "t": 20.98
+  },
+  {
+   "w": "pribadimu.",
+   "t": 21.0
+  },
+  {
+   "w": "Uangmu",
+   "t": 21.36
+  },
+  {
+   "w": "sendiri,",
+   "t": 21.44
+  },
+  {
+   "w": "iya",
+   "t": 21.52
+  },
+  {
+   "w": "uangmu",
+   "t": 21.76
+  },
+  {
+   "w": "sendiri",
+   "t": 22.08
+  },
+  {
+   "w": "di",
+   "t": 22.28
+  },
+  {
+   "w": "rekening",
+   "t": 22.44
+  },
+  {
+   "w": "bank",
+   "t": 22.8
+  },
+  {
+   "w": "misalnya",
+   "t": 22.92
+  },
+  {
+   "w": "sisa",
+   "t": 23.16
+  },
+  {
+   "w": "20",
+   "t": 23.4
+  },
+  {
+   "w": "juta",
+   "t": 23.68
+  },
+  {
+   "w": "ya",
+   "t": 23.92
+  },
+  {
+   "w": "itu",
+   "t": 24.04
+  },
+  {
+   "w": "uangmu",
+   "t": 24.16
+  },
+  {
+   "w": "20",
+   "t": 24.44
+  },
+  {
+   "w": "juta.",
+   "t": 24.64
+  },
+  {
+   "w": "500",
+   "t": 25.48
+  },
+  {
+   "w": "itu",
+   "t": 25.8
+  },
+  {
+   "w": "punyanya",
+   "t": 25.92
+  },
+  {
+   "w": "bisnismu",
+   "t": 26.4
+  },
+  {
+   "w": "yang",
+   "t": 26.84
+  },
+  {
+   "w": "berhasil",
+   "t": 27.0
+  },
+  {
+   "w": "duit",
+   "t": 28.58
+  },
+  {
+   "w": "itu",
+   "t": 28.9
+  },
+  {
+   "w": "terus",
+   "t": 29.06
+  },
+  {
+   "w": "gitu",
+   "t": 29.3
+  },
+  {
+   "w": "loh",
+   "t": 29.46
+  },
+  {
+   "w": "maksudnya.",
+   "t": 29.54
+  }
+ ]
+}
