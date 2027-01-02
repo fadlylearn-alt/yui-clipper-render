@@ -1,0 +1,503 @@
+{
+ "canvas": [
+  1280,
+  720
+ ],
+ "segments": [
+  {
+   "type": "video",
+   "file": "jobs/atta-2/segments/nabung.mp4",
+   "start": 0,
+   "duration": 31.6,
+   "cropX": 0.5
+  },
+  {
+   "type": "video",
+   "file": "jobs/atta-2/segments/balik-modal.mp4",
+   "start": 0,
+   "duration": 8.16,
+   "cropX": 0.5
+  },
+  {
+   "type": "photo",
+   "file": "jobs/atta-2/segments/cta.jpg",
+   "duration": 5.5,
+   "zoom": false
+  }
+ ],
+ "musicUrl": "",
+ "config": {
+  "style": "simple-light",
+  "hookTitle": "Gaji 3 juta, nabung setahun buat bangkit",
+  "hookAccent": "bangkit",
+  "hookSubtitle": "Cenli Yani · bangkit dari titik terendah",
+  "showLabel": "DIDIMAX",
+  "episodeLabel": "CENLI YANI",
+  "speakerName": "",
+  "speakerRole": "",
+  "footerCredit": "",
+  "credit": "",
+  "endingQuote": "Belajar Trading Sama Cenli Yani",
+  "endingAccent": "Cenli Yani",
+  "durationSec": 45.26,
+  "emphasisWords": [
+   "struggle",
+   "nabung",
+   "30",
+   "juta",
+   "gaji",
+   "balik",
+   "modal"
+  ],
+  "crop": {
+   "wideRanges": [],
+   "wideScale": 1.85,
+   "origin": "50% 45%",
+   "x": 0.5,
+   "scale": 1
+  },
+  "assets": [
+   {
+    "type": "quote",
+    "from": 34.0,
+    "to": 39.8,
+    "title": "Balik modal, uangnya dikembalikan ke Mama",
+    "label": "CENLI YANI"
+   }
+  ]
+ },
+ "words": [
+  {
+   "w": "karena",
+   "t": 0.0
+  },
+  {
+   "w": "uang",
+   "t": 0.32
+  },
+  {
+   "w": "aku",
+   "t": 0.52
+  },
+  {
+   "w": "habis",
+   "t": 0.72
+  },
+  {
+   "w": "di",
+   "t": 0.96
+  },
+  {
+   "w": "situ,",
+   "t": 1.08
+  },
+  {
+   "w": "makanya",
+   "t": 1.36
+  },
+  {
+   "w": "aku",
+   "t": 1.68
+  },
+  {
+   "w": "struggle",
+   "t": 2.16
+  },
+  {
+   "w": "lagi",
+   "t": 2.52
+  },
+  {
+   "w": "aku",
+   "t": 2.72
+  },
+  {
+   "w": "aku",
+   "t": 3.08
+  },
+  {
+   "w": "kerja",
+   "t": 3.24
+  },
+  {
+   "w": "lagi",
+   "t": 3.56
+  },
+  {
+   "w": "aku",
+   "t": 3.8
+  },
+  {
+   "w": "nabung",
+   "t": 4.0
+  },
+  {
+   "w": "lagi",
+   "t": 4.28
+  },
+  {
+   "w": "dari",
+   "t": 4.52
+  },
+  {
+   "w": "hasil",
+   "t": 4.72
+  },
+  {
+   "w": "gaji",
+   "t": 4.96
+  },
+  {
+   "w": "aku,",
+   "t": 5.24
+  },
+  {
+   "w": "kemarin",
+   "t": 6.32
+  },
+  {
+   "w": "dapat",
+   "t": 7.28
+  },
+  {
+   "w": "uangnya",
+   "t": 7.64
+  },
+  {
+   "w": "sekitar",
+   "t": 8.2
+  },
+  {
+   "w": "30",
+   "t": 8.48
+  },
+  {
+   "w": "juta,",
+   "t": 8.92
+  },
+  {
+   "w": "kekumpulnya",
+   "t": 9.2
+  },
+  {
+   "w": "30",
+   "t": 9.64
+  },
+  {
+   "w": "juta",
+   "t": 9.96
+  },
+  {
+   "w": "sekitar",
+   "t": 10.16
+  },
+  {
+   "w": "1",
+   "t": 10.48
+  },
+  {
+   "w": "tahun.",
+   "t": 10.72
+  },
+  {
+   "w": "Itu",
+   "t": 11.64
+  },
+  {
+   "w": "10",
+   "t": 12.2
+  },
+  {
+   "w": "juta?",
+   "t": 12.48
+  },
+  {
+   "w": "30",
+   "t": 12.96
+  },
+  {
+   "w": "juta.",
+   "t": 13.6
+  },
+  {
+   "w": "30",
+   "t": 13.88
+  },
+  {
+   "w": "juta",
+   "t": 14.2
+  },
+  {
+   "w": "1",
+   "t": 14.4
+  },
+  {
+   "w": "tahun",
+   "t": 14.52
+  },
+  {
+   "w": "berarti",
+   "t": 14.72
+  },
+  {
+   "w": "trading",
+   "t": 14.8
+  },
+  {
+   "w": "lagi,",
+   "t": 15.08
+  },
+  {
+   "w": "aku",
+   "t": 15.44
+  },
+  {
+   "w": "bangun",
+   "t": 15.64
+  },
+  {
+   "w": "lagi.",
+   "t": 15.88
+  },
+  {
+   "w": "Sebulan",
+   "t": 15.96
+  },
+  {
+   "w": "harus",
+   "t": 16.32
+  },
+  {
+   "w": "nabung",
+   "t": 16.6
+  },
+  {
+   "w": "sekitar",
+   "t": 17.32
+  },
+  {
+   "w": "2",
+   "t": 19.0
+  },
+  {
+   "w": "jutaan",
+   "t": 19.24
+  },
+  {
+   "w": "ya,",
+   "t": 19.76
+  },
+  {
+   "w": "2",
+   "t": 19.92
+  },
+  {
+   "w": "sampai",
+   "t": 20.08
+  },
+  {
+   "w": "3",
+   "t": 20.28
+  },
+  {
+   "w": "juta.",
+   "t": 20.48
+  },
+  {
+   "w": "sebulan",
+   "t": 20.76
+  },
+  {
+   "w": "3",
+   "t": 21.0
+  },
+  {
+   "w": "juta.",
+   "t": 21.16
+  },
+  {
+   "w": "Gaji",
+   "t": 22.12
+  },
+  {
+   "w": "sebulan",
+   "t": 22.36
+  },
+  {
+   "w": "3",
+   "t": 22.68
+  },
+  {
+   "w": "juta?",
+   "t": 22.88
+  },
+  {
+   "w": "makan",
+   "t": 23.36
+  },
+  {
+   "w": "sebulan",
+   "t": 23.88
+  },
+  {
+   "w": "itu",
+   "t": 24.36
+  },
+  {
+   "w": "sama",
+   "t": 24.88
+  },
+  {
+   "w": "ongkos",
+   "t": 25.16
+  },
+  {
+   "w": "jalan",
+   "t": 25.76
+  },
+  {
+   "w": "kaki",
+   "t": 26.08
+  },
+  {
+   "w": "tuh",
+   "t": 26.36
+  },
+  {
+   "w": "20",
+   "t": 26.52
+  },
+  {
+   "w": "ribu",
+   "t": 26.84
+  },
+  {
+   "w": "lah",
+   "t": 27.08
+  },
+  {
+   "w": "kalau",
+   "t": 27.2
+  },
+  {
+   "w": "kerja.",
+   "t": 27.4
+  },
+  {
+   "w": "Jadi",
+   "t": 28.2
+  },
+  {
+   "w": "600",
+   "t": 28.32
+  },
+  {
+   "w": "ribu",
+   "t": 28.72
+  },
+  {
+   "w": "doang.",
+   "t": 29.28
+  },
+  {
+   "w": "Iya,",
+   "t": 30.44
+  },
+  {
+   "w": "dulu",
+   "t": 30.72
+  },
+  {
+   "w": "tuh",
+   "t": 30.96
+  },
+  {
+   "w": "kayak",
+   "t": 31.08
+  },
+  {
+   "w": "gitu.",
+   "t": 31.24
+  },
+  {
+   "w": "aku",
+   "t": 32.8
+  },
+  {
+   "w": "kerja,",
+   "t": 33.0
+  },
+  {
+   "w": "struggle,",
+   "t": 33.36
+  },
+  {
+   "w": "trading",
+   "t": 34.92
+  },
+  {
+   "w": "lagi,",
+   "t": 35.2
+  },
+  {
+   "w": "alhamdulillah",
+   "t": 35.92
+  },
+  {
+   "w": "udah",
+   "t": 36.36
+  },
+  {
+   "w": "balik",
+   "t": 36.48
+  },
+  {
+   "w": "modal",
+   "t": 36.72
+  },
+  {
+   "w": "lagi",
+   "t": 37.0
+  },
+  {
+   "w": "si",
+   "t": 37.2
+  },
+  {
+   "w": "modal",
+   "t": 37.28
+  },
+  {
+   "w": "yang",
+   "t": 37.6
+  },
+  {
+   "w": "50",
+   "t": 37.84
+  },
+  {
+   "w": "juta",
+   "t": 38.2
+  },
+  {
+   "w": "ini",
+   "t": 38.4
+  },
+  {
+   "w": "aku",
+   "t": 38.52
+  },
+  {
+   "w": "balikin",
+   "t": 38.68
+  },
+  {
+   "w": "ke",
+   "t": 39.0
+  },
+  {
+   "w": "mama.",
+   "t": 39.08
+  }
+ ]
+}
