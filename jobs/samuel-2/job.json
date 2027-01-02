@@ -1,0 +1,369 @@
+{
+ "canvas": [
+  1280,
+  720
+ ],
+ "segments": [
+  {
+   "type": "video",
+   "file": "jobs/samuel-2/segments/disiplin.mp4",
+   "start": 0,
+   "duration": 5.5,
+   "cropX": 0.5
+  },
+  {
+   "type": "video",
+   "file": "jobs/samuel-2/segments/konfirmasi.mp4",
+   "start": 0,
+   "duration": 10.9,
+   "cropX": 0.5
+  },
+  {
+   "type": "video",
+   "file": "jobs/samuel-2/segments/planning.mp4",
+   "start": 0,
+   "duration": 20.7,
+   "cropX": 0.5
+  },
+  {
+   "type": "photo",
+   "file": "jobs/samuel-2/segments/cta.jpg",
+   "duration": 4.0,
+   "zoom": false
+  }
+ ],
+ "musicUrl": "",
+ "config": {
+  "style": "simple-serif",
+  "hookTitle": "Kuncinya satu: disiplin dan planning",
+  "hookAccent": "disiplin",
+  "hookSubtitle": "Cenli Yani · rules trading",
+  "showLabel": "DIDIMAX",
+  "episodeLabel": "CENLI YANI",
+  "speakerName": "",
+  "speakerRole": "",
+  "footerCredit": "",
+  "credit": "",
+  "endingQuote": "Belajar trading bersama Cenli Yani",
+  "endingAccent": "Cenli Yani",
+  "durationSec": 41.1,
+  "emphasisWords": [
+   "disiplin",
+   "konfirmasi",
+   "support",
+   "resistance",
+   "planning",
+   "risiko"
+  ],
+  "crop": {
+   "wideRanges": [],
+   "wideScale": 1.85,
+   "origin": "50% 45%",
+   "x": 0.5,
+   "scale": 1
+  },
+  "assets": [
+   {
+    "type": "quote",
+    "from": 16.5,
+    "to": 22.5,
+    "title": "Planning dulu, baru masuk market",
+    "label": "CENLI YANI"
+   }
+  ]
+ },
+ "words": [
+  {
+   "w": "Sebenarnya",
+   "t": 0.0
+  },
+  {
+   "w": "kuncinya",
+   "t": 1.4
+  },
+  {
+   "w": "itu",
+   "t": 1.8
+  },
+  {
+   "w": "cuman",
+   "t": 2.0
+  },
+  {
+   "w": "satu",
+   "t": 2.3
+  },
+  {
+   "w": "disiplin",
+   "t": 2.8
+  },
+  {
+   "w": "nya",
+   "t": 3.9
+  },
+  {
+   "w": "terus",
+   "t": 4.8
+  },
+  {
+   "w": "Di",
+   "t": 5.5
+  },
+  {
+   "w": "dalamnya",
+   "t": 5.6
+  },
+  {
+   "w": "itu",
+   "t": 6.4
+  },
+  {
+   "w": "ada",
+   "t": 6.5
+  },
+  {
+   "w": "pemahaman",
+   "t": 6.7
+  },
+  {
+   "w": "tentang",
+   "t": 7.2
+  },
+  {
+   "w": "konfirmasi,",
+   "t": 7.9
+  },
+  {
+   "w": "candle",
+   "t": 10.5
+  },
+  {
+   "w": "koreksi",
+   "t": 10.9
+  },
+  {
+   "w": "lalu",
+   "t": 12.1
+  },
+  {
+   "w": "ada",
+   "t": 12.3
+  },
+  {
+   "w": "lagi",
+   "t": 12.6
+  },
+  {
+   "w": "support",
+   "t": 13.5
+  },
+  {
+   "w": "resistance.",
+   "t": 13.8
+  },
+  {
+   "w": "Nah",
+   "t": 14.7
+  },
+  {
+   "w": "dari",
+   "t": 14.9
+  },
+  {
+   "w": "situ",
+   "t": 15.1
+  },
+  {
+   "w": "yang",
+   "t": 15.3
+  },
+  {
+   "w": "harus",
+   "t": 15.4
+  },
+  {
+   "w": "kita",
+   "t": 15.7
+  },
+  {
+   "w": "pahami",
+   "t": 15.9
+  },
+  {
+   "w": "untuk",
+   "t": 16.3
+  },
+  {
+   "w": "planning",
+   "t": 17.1
+  },
+  {
+   "w": "trading",
+   "t": 17.5
+  },
+  {
+   "w": "di",
+   "t": 17.8
+  },
+  {
+   "w": "sini",
+   "t": 17.9
+  },
+  {
+   "w": "berapa",
+   "t": 18.8
+  },
+  {
+   "w": "modal",
+   "t": 19.2
+  },
+  {
+   "w": "yang",
+   "t": 19.6
+  },
+  {
+   "w": "akan",
+   "t": 19.8
+  },
+  {
+   "w": "kita",
+   "t": 20.0
+  },
+  {
+   "w": "investasikan",
+   "t": 20.3
+  },
+  {
+   "w": "untuk",
+   "t": 21.0
+  },
+  {
+   "w": "trading,",
+   "t": 21.2
+  },
+  {
+   "w": "berapa",
+   "t": 22.1
+  },
+  {
+   "w": "persen",
+   "t": 22.4
+  },
+  {
+   "w": "risiko",
+   "t": 23.6
+  },
+  {
+   "w": "yang",
+   "t": 24.0
+  },
+  {
+   "w": "harus",
+   "t": 24.1
+  },
+  {
+   "w": "kita",
+   "t": 24.4
+  },
+  {
+   "w": "siapkan",
+   "t": 24.9
+  },
+  {
+   "w": "jikalau",
+   "t": 25.6
+  },
+  {
+   "w": "kita",
+   "t": 26.2
+  },
+  {
+   "w": "harus",
+   "t": 26.4
+  },
+  {
+   "w": "menanggung",
+   "t": 26.6
+  },
+  {
+   "w": "kerugian",
+   "t": 26.9
+  },
+  {
+   "w": "pada",
+   "t": 27.3
+  },
+  {
+   "w": "saat",
+   "t": 27.4
+  },
+  {
+   "w": "itu.",
+   "t": 27.7
+  },
+  {
+   "w": "Oke.",
+   "t": 28.0
+  },
+  {
+   "w": "Itu",
+   "t": 28.6
+  },
+  {
+   "w": "Di",
+   "t": 29.6
+  },
+  {
+   "w": "dalamnya",
+   "t": 29.8
+  },
+  {
+   "w": "juga",
+   "t": 30.1
+  },
+  {
+   "w": "ada",
+   "t": 30.3
+  },
+  {
+   "w": "pengaturan",
+   "t": 30.4
+  },
+  {
+   "w": "berapa",
+   "t": 31.2
+  },
+  {
+   "w": "lot",
+   "t": 31.6
+  },
+  {
+   "w": "yang",
+   "t": 31.8
+  },
+  {
+   "w": "dipakai,",
+   "t": 31.9
+  },
+  {
+   "w": "berapa",
+   "t": 33.0
+  },
+  {
+   "w": "SL",
+   "t": 34.1
+  },
+  {
+   "w": "yang",
+   "t": 34.5
+  },
+  {
+   "w": "harus",
+   "t": 34.7
+  },
+  {
+   "w": "disiapkan",
+   "t": 35.1
+  }
+ ]
+}
