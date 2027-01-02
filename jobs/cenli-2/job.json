@@ -1,0 +1,401 @@
+{
+ "canvas": [
+  1280,
+  720
+ ],
+ "segments": [
+  {
+   "type": "video",
+   "file": "jobs/cenli-1/segments/cepat-kaya.mp4",
+   "start": 0,
+   "duration": 19.4,
+   "cropX": 0.5
+  },
+  {
+   "type": "video",
+   "file": "jobs/cenli-1/segments/literasi.mp4",
+   "start": 0,
+   "duration": 16.0,
+   "cropX": 0.5
+  },
+  {
+   "type": "photo",
+   "file": "jobs/cenli-1/segments/cta.jpg",
+   "duration": 4.0,
+   "zoom": false
+  }
+ ],
+ "musicUrl": "",
+ "config": {
+  "style": "simple-light",
+  "hookTitle": "Trading bukan skema cepat kaya",
+  "hookAccent": "cepat kaya",
+  "hookSubtitle": "Cenli Yani · Didimax",
+  "showLabel": "DIDIMAX",
+  "episodeLabel": "CENLI YANI",
+  "speakerName": "",
+  "speakerRole": "",
+  "footerCredit": "",
+  "credit": "",
+  "endingQuote": "Yuk trading bareng Cenli Yani",
+  "endingAccent": "Cenli Yani",
+  "durationSec": 39.4,
+  "emphasisWords": [
+   "trading",
+   "ilmu",
+   "kedisiplinan",
+   "risiko",
+   "literasi"
+  ],
+  "crop": {
+   "wideRanges": [],
+   "wideScale": 1.85,
+   "origin": "50% 45%",
+   "x": 0.5,
+   "scale": 1
+  },
+  "assets": [
+   {
+    "type": "checklist",
+    "from": 9.8,
+    "to": 35.2,
+    "title": "Yang perlu dibangun",
+    "items": [
+     "Ilmu yang dipelajari",
+     "Kedisiplinan",
+     "Kesiapan menghadapi risiko"
+    ]
+   }
+  ]
+ },
+ "words": [
+  {
+   "w": "Tantangan",
+   "t": 0.09
+  },
+  {
+   "w": "terbesarnya",
+   "t": 0.57
+  },
+  {
+   "w": "adalah",
+   "t": 1.09
+  },
+  {
+   "w": "masyarakat",
+   "t": 2.25
+  },
+  {
+   "w": "Indonesia",
+   "t": 2.65
+  },
+  {
+   "w": "itu",
+   "t": 3.01
+  },
+  {
+   "w": "masih",
+   "t": 3.17
+  },
+  {
+   "w": "beranggapan",
+   "t": 3.37
+  },
+  {
+   "w": "bahwa",
+   "t": 3.77
+  },
+  {
+   "w": "trading",
+   "t": 3.93
+  },
+  {
+   "w": "forex",
+   "t": 4.25
+  },
+  {
+   "w": "ini",
+   "t": 4.53
+  },
+  {
+   "w": "adalah",
+   "t": 4.73
+  },
+  {
+   "w": "skema",
+   "t": 4.97
+  },
+  {
+   "w": "untuk",
+   "t": 5.21
+  },
+  {
+   "w": "cepat",
+   "t": 5.37
+  },
+  {
+   "w": "kaya.",
+   "t": 5.93
+  },
+  {
+   "w": "Oh,",
+   "t": 6.33
+  },
+  {
+   "w": "baik.",
+   "t": 6.45
+  },
+  {
+   "w": "Kami",
+   "t": 7.13
+  },
+  {
+   "w": "ingin",
+   "t": 7.37
+  },
+  {
+   "w": "membangun",
+   "t": 7.53
+  },
+  {
+   "w": "pemahaman",
+   "t": 7.85
+  },
+  {
+   "w": "bahwa",
+   "t": 8.29
+  },
+  {
+   "w": "trading",
+   "t": 8.49
+  },
+  {
+   "w": "bukan",
+   "t": 8.81
+  },
+  {
+   "w": "hanya",
+   "t": 9.01
+  },
+  {
+   "w": "mencari",
+   "t": 9.21
+  },
+  {
+   "w": "peluang",
+   "t": 9.53
+  },
+  {
+   "w": "keuntungan,",
+   "t": 9.81
+  },
+  {
+   "w": "tetapi",
+   "t": 10.45
+  },
+  {
+   "w": "juga",
+   "t": 10.81
+  },
+  {
+   "w": "ada",
+   "t": 12.37
+  },
+  {
+   "w": "ilmu",
+   "t": 12.61
+  },
+  {
+   "w": "yang",
+   "t": 12.85
+  },
+  {
+   "w": "harus",
+   "t": 12.97
+  },
+  {
+   "w": "dipelajari,",
+   "t": 13.21
+  },
+  {
+   "w": "ada",
+   "t": 14.25
+  },
+  {
+   "w": "kedisiplinan",
+   "t": 14.41
+  },
+  {
+   "w": "yang",
+   "t": 15.13
+  },
+  {
+   "w": "harus",
+   "t": 15.25
+  },
+  {
+   "w": "kita",
+   "t": 15.49
+  },
+  {
+   "w": "bangun,",
+   "t": 16.65
+  },
+  {
+   "w": "dan",
+   "t": 17.09
+  },
+  {
+   "w": "juga",
+   "t": 17.25
+  },
+  {
+   "w": "ada",
+   "t": 17.49
+  },
+  {
+   "w": "kesiapan",
+   "t": 17.77
+  },
+  {
+   "w": "untuk",
+   "t": 18.21
+  },
+  {
+   "w": "menghadapi",
+   "t": 18.37
+  },
+  {
+   "w": "risiko.",
+   "t": 18.77
+  },
+  {
+   "w": "Mungkin",
+   "t": 19.62
+  },
+  {
+   "w": "literasi",
+   "t": 19.94
+  },
+  {
+   "w": "itu",
+   "t": 20.74
+  },
+  {
+   "w": "perlu",
+   "t": 21.14
+  },
+  {
+   "w": "terus",
+   "t": 21.58
+  },
+  {
+   "w": "ditingkatkan",
+   "t": 21.86
+  },
+  {
+   "w": "ya",
+   "t": 22.58
+  },
+  {
+   "w": "karena",
+   "t": 22.74
+  },
+  {
+   "w": "masyarakat",
+   "t": 22.98
+  },
+  {
+   "w": "Indonesia",
+   "t": 23.54
+  },
+  {
+   "w": "itu",
+   "t": 23.9
+  },
+  {
+   "w": "harus",
+   "t": 24.02
+  },
+  {
+   "w": "tahu",
+   "t": 24.26
+  },
+  {
+   "w": "bagaimana",
+   "t": 24.42
+  },
+  {
+   "w": "caranya",
+   "t": 24.86
+  },
+  {
+   "w": "trading,",
+   "t": 25.26
+  },
+  {
+   "w": "bagaimana",
+   "t": 26.14
+  },
+  {
+   "w": "risiko",
+   "t": 26.66
+  },
+  {
+   "w": "peluangnya",
+   "t": 27.18
+  },
+  {
+   "w": "sebelum",
+   "t": 29.82
+  },
+  {
+   "w": "memulai",
+   "t": 30.18
+  },
+  {
+   "w": "transaksi",
+   "t": 30.54
+  },
+  {
+   "w": "agar",
+   "t": 31.14
+  },
+  {
+   "w": "lebih",
+   "t": 31.38
+  },
+  {
+   "w": "pemahamannya",
+   "t": 32.62
+  },
+  {
+   "w": "lebih",
+   "t": 33.18
+  },
+  {
+   "w": "dalam",
+   "t": 33.42
+  },
+  {
+   "w": "dan",
+   "t": 33.7
+  },
+  {
+   "w": "lebih",
+   "t": 33.82
+  },
+  {
+   "w": "jauh.",
+   "t": 34.02
+  },
+  {
+   "w": "Seperti",
+   "t": 35.18
+  },
+  {
+   "w": "itu.",
+   "t": 35.42
+  }
+ ]
+}
